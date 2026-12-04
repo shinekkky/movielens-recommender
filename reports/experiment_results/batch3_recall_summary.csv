@@ -1,0 +1,4 @@
+﻿algorithm,users_requested,users_with_results,coverage_rate,total_recommendations,avg_recommendations,avg_candidate_count,avg_neighbor_count,mean_runtime_ms,p95_runtime_ms,build_ms,build_peak_mb,model_nnz,model_memory_mb,reason_counts
+popular,20,20,1.0,200,10.0,3350.1,0.0,0.1251,0.15478000000000136,0.2705,0.184,3465,0.0,
+item_cf,20,20,1.0,200,10.0,555.6,3482.5,0.165495,0.29069500000000004,885.5807,200.5904,161619,1.2472,
+user_cf,20,20,1.0,200,10.0,903.3,50.0,2.003675,2.6868250000000002,6.4426,18.0208,469250,3.6031,

@@ -1,0 +1,14 @@
+# Batch 6.2 strategy configuration. Loaded independently from
+# configs/config.yaml and configs/ranking.yaml so that data, recall,
+# evaluation, and ranking configuration remain reusable and unchanged.
+
+user_state:
+  # Inclusive upper bound on request-time available history that still
+  # counts as low-activity. Based on the Batch 6.2.0 Train distribution
+  # audit: per-user Train interactions P10 ~= 21, min = 16; 20 aligns with
+  # split.min_user_interactions and isolates the bottom ~9% of users.
+  low_activity_max_history: 20
+  # Inclusive minimum positive (rating >= 4) history required for normal
+  # activity. Users with history but zero positives cannot use collaborative
+  # filtering, so they must remain low-activity.
+  min_positive_history: 1

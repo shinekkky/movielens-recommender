@@ -1,0 +1,22 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Large / reproducible data artifacts
+data/raw/
+data/processed/
+data/split/
+data/recommendations/
+data/features/
+artifacts/
+models/*.pkl
+models/*.joblib
+models/*.txt
+models/*.json
+models/*.db
+
+# Generated reports are deliverables but experiment caches are not
+reports/experiment_results/*.cache
+reports/experiments/**/*.log

@@ -1,0 +1,655 @@
+{
+  "batch": "batch1_data",
+  "generated_at": "2026-12-03T17:27:28",
+  "config": {
+    "project": {
+      "name": "user-behavior-recommendation-system",
+      "description": "MovieLens 1M 用户行为电影推荐系统",
+      "seed": 42,
+      "python_version": "3.14"
+    },
+    "paths": {
+      "raw_dir": "data/raw/ml-1m",
+      "raw_ratings": "data/raw/ml-1m/ratings.dat",
+      "raw_movies": "data/raw/ml-1m/movies.dat",
+      "raw_users": "data/raw/ml-1m/users.dat",
+      "processed_dir": "data/processed",
+      "split_dir": "data/split",
+      "recommendations_dir": "data/recommendations/batch3",
+      "batch4_dir": "data/recommendations/batch4",
+      "experiments_dir": "reports/experiments/batch4",
+      "features_dir": "data/features",
+      "models_dir": "models",
+      "figures_dir": "reports/figures",
+      "results_dir": "reports/experiment_results"
+    },
+    "data": {
+      "separator": "::",
+      "encoding": "latin-1",
+      "rating_min": 1,
+      "rating_max": 5,
+      "positive_rating_threshold": 4,
+      "min_user_interactions": 5,
+      "expected_rows": {
+        "ratings": 1000209,
+        "movies": 3883,
+        "users": 6040
+      },
+      "expected_genres": [
+        "Action",
+        "Adventure",
+        "Animation",
+        "Children's",
+        "Comedy",
+        "Crime",
+        "Documentary",
+        "Drama",
+        "Fantasy",
+        "Film-Noir",
+        "Horror",
+        "Musical",
+        "Mystery",
+        "Romance",
+        "Sci-Fi",
+        "Thriller",
+        "War",
+        "Western"
+      ],
+      "age_map": {
+        "1": "Under 18",
+        "18": "18-24",
+        "25": "25-34",
+        "35": "35-44",
+        "45": "45-49",
+        "50": "50-55",
+        "56": "56+"
+      },
+      "occupation_map": {
+        "0": "other/not specified",
+        "1": "academic/educator",
+        "2": "artist",
+        "3": "clerical/admin",
+        "4": "college/grad student",
+        "5": "customer service",
+        "6": "doctor/health care",
+        "7": "executive/managerial",
+        "8": "farmer",
+        "9": "homemaker",
+        "10": "K-12 student",
+        "11": "lawyer",
+        "12": "programmer",
+        "13": "retired",
+        "14": "sales/marketing",
+        "15": "scientist",
+        "16": "self-employed",
+        "17": "technician/engineer",
+        "18": "tradesman/craftsman",
+        "19": "unemployed",
+        "20": "writer"
+      }
+    },
+    "split": {
+      "train_ratio": 0.8,
+      "val_ratio": 0.1,
+      "test_ratio": 0.1,
+      "order_by": "timestamp",
+      "tie_breaker": "movie_id",
+      "min_user_interactions": 20,
+      "positive_rating_threshold": 4
+    },
+    "recommendation": {
+      "default_top_k": 10,
+      "max_top_k": 100,
+      "sample_users": 20,
+      "popular": {
+        "min_positive_users": 1
+      },
+      "item_cf": {
+        "top_neighbors": 50,
+        "min_cooccurrence": 2,
+        "similarity_threshold": 0.0
+      },
+      "user_cf": {
+        "top_neighbors": 50,
+        "similarity_threshold": 0.0
+      },
+      "als": {
+        "factors": 64,
+        "regularization": 0.05,
+        "iterations": 15,
+        "alpha": 40.0,
+        "random_state": 42,
+        "model_version": "implicit-als-0.7.3-cpu",
+        "num_threads": 1
+      },
+      "fusion": {
+        "sources": [
+          "popular",
+          "item_cf",
+          "user_cf",
+          "als"
+        ],
+        "weighted": {
+          "weights": {
+            "popular": 0.1,
+            "item_cf": 0.35,
+            "user_cf": 0.25,
+            "als": 0.3
+          }
+        },
+        "rrf": {
+          "c": 60.0
+        },
+        "per_source_candidates": 100
+      }
+    },
+    "evaluation": {
+      "k_list": [
+        5,
+        10,
+        20
+      ],
+      "bootstrap_iters": 1000,
+      "bootstrap_ci": 0.95,
+      "recall_k_list": [
+        10,
+        20
+      ],
+      "min_validation_positives": 1,
+      "coverage_universe": "train_positive_items",
+      "segment_edges": [
+        10,
+        50
+      ],
+      "segment_labels": [
+        "short",
+        "medium",
+        "long"
+      ]
+    },
+    "experiment": {
+      "recall_sample_users": 10
+    }
+  },
+  "environment": {
+    "python": "3.14.7",
+    "python_executable": "C:\\Python314\\python.exe",
+    "platform": "Windows-11-10.0.22621-SP0",
+    "packages": {
+      "pandas": "3.1.0",
+      "numpy": "2.5.3",
+      "scipy": "1.18.1",
+      "scikit-learn": "1.9.1",
+      "implicit": "0.7.3",
+      "lightgbm": "4.7.0",
+      "SQLAlchemy": "2.1.9",
+      "streamlit": "1.67.0",
+      "matplotlib": "3.11.2",
+      "seaborn": "0.13.2",
+      "PyYAML": "6.0.3",
+      "pyarrow": "26.0.1",
+      "pytest": "9.1.1",
+      "joblib": "1.6.0",
+      "tqdm": "4.70.1"
+    }
+  },
+  "raw_files": {
+    "ratings": {
+      "path": "D:\\Desktop\\实习投递\\项目岗位分流\\算法\\suanfa\\data\\raw\\ml-1m\\ratings.dat",
+      "size_bytes": 24594131,
+      "line_count": 1000209,
+      "malformed_count": 0,
+      "malformed_line_numbers": [],
+      "parsed_rows": 1000209
+    },
+    "movies": {
+      "path": "D:\\Desktop\\实习投递\\项目岗位分流\\算法\\suanfa\\data\\raw\\ml-1m\\movies.dat",
+      "size_bytes": 171308,
+      "line_count": 3883,
+      "malformed_count": 0,
+      "malformed_line_numbers": [],
+      "parsed_rows": 3883
+    },
+    "users": {
+      "path": "D:\\Desktop\\实习投递\\项目岗位分流\\算法\\suanfa\\data\\raw\\ml-1m\\users.dat",
+      "size_bytes": 134368,
+      "line_count": 6040,
+      "malformed_count": 0,
+      "malformed_line_numbers": [],
+      "parsed_rows": 6040
+    }
+  },
+  "quality_checks": [
+    {
+      "name": "dat_line_format",
+      "status": "pass",
+      "severity": "error",
+      "details": "malformed lines: {'ratings': 0, 'movies': 0, 'users': 0}"
+    },
+    {
+      "name": "expected_row_counts",
+      "status": "pass",
+      "severity": "error",
+      "details": "actual={'ratings': 1000209, 'movies': 3883, 'users': 6040}, expected={'ratings': 1000209, 'movies': 3883, 'users': 6040}"
+    },
+    {
+      "name": "missing_values",
+      "status": "pass",
+      "severity": "error",
+      "details": "null cells: {'ratings': 0, 'movies': 0, 'users': 0}"
+    },
+    {
+      "name": "duplicate_user_movie_pairs",
+      "status": "pass",
+      "severity": "error",
+      "details": "duplicated (user_id, movie_id) pairs: 0"
+    },
+    {
+      "name": "duplicate_entity_ids",
+      "status": "pass",
+      "severity": "error",
+      "details": "duplicated ids: {'movies': 0, 'users': 0}"
+    },
+    {
+      "name": "referential_integrity",
+      "status": "pass",
+      "severity": "error",
+      "details": "rating user ids not in users.dat: 0; rating movie ids not in movies.dat: 0"
+    },
+    {
+      "name": "rating_range",
+      "status": "pass",
+      "severity": "error",
+      "details": "observed [1, 5], expected [1, 5]"
+    },
+    {
+      "name": "timestamp_validity",
+      "status": "pass",
+      "severity": "error",
+      "details": "range: 2000-04-25 23:05:32 -> 2003-02-28 17:49:50"
+    },
+    {
+      "name": "user_activity_floor",
+      "status": "pass",
+      "severity": "warning",
+      "details": "min interactions per user=20, configured floor=5"
+    },
+    {
+      "name": "users_with_ratings",
+      "status": "pass",
+      "severity": "warning",
+      "details": "users with no ratings: 0"
+    },
+    {
+      "name": "genre_vocabulary",
+      "status": "pass",
+      "severity": "error",
+      "details": "genres observed=18, unexpected=[]"
+    },
+    {
+      "name": "release_year_parsed",
+      "status": "pass",
+      "severity": "warning",
+      "details": "movies without a parsed year: 0"
+    },
+    {
+      "name": "gender_values",
+      "status": "pass",
+      "severity": "error",
+      "details": "unexpected gender values: []"
+    },
+    {
+      "name": "age_codes",
+      "status": "pass",
+      "severity": "error",
+      "details": "unexpected age codes: []"
+    },
+    {
+      "name": "occupation_codes",
+      "status": "pass",
+      "severity": "error",
+      "details": "unexpected occupation codes: []"
+    },
+    {
+      "name": "zip_format",
+      "status": "warn",
+      "severity": "warning",
+      "details": "non-5-digit zip codes retained (not dropped): 81"
+    },
+    {
+      "name": "unrated_catalog_movies",
+      "status": "info",
+      "severity": "info",
+      "details": "catalog movies with zero ratings: 177"
+    },
+    {
+      "name": "positive_label_rule",
+      "status": "info",
+      "severity": "info",
+      "details": "positive feedback = rating >= 4; share=0.5752 (575281/1000209)"
+    }
+  ],
+  "checks_summary": {
+    "pass": 15,
+    "warn": 1,
+    "fail": 0,
+    "info": 2
+  },
+  "statistics": {
+    "overview": {
+      "n_ratings": 1000209,
+      "n_users": 6040,
+      "n_movies": 3883,
+      "n_rated_movies": 3706,
+      "n_unrated_movies": 177,
+      "matrix_density": 0.042647,
+      "matrix_sparsity": 0.957353,
+      "rating_mean": 3.5816,
+      "rating_std": 1.1171,
+      "timestamp_min": "2000-04-25 23:05:32",
+      "timestamp_max": "2003-02-28 17:49:50",
+      "span_days": 1038,
+      "positive_threshold": 4,
+      "positive_count": 575281,
+      "positive_share": 0.575161
+    },
+    "ratings": {
+      "distribution": {
+        "1": {
+          "count": 56174,
+          "share": 0.056162
+        },
+        "2": {
+          "count": 107557,
+          "share": 0.107535
+        },
+        "3": {
+          "count": 261197,
+          "share": 0.261142
+        },
+        "4": {
+          "count": 348971,
+          "share": 0.348898
+        },
+        "5": {
+          "count": 226310,
+          "share": 0.226263
+        }
+      }
+    },
+    "users": {
+      "interactions": {
+        "count": 6040,
+        "mean": 165.5975,
+        "std": 192.747,
+        "min": 20.0,
+        "p25": 44.0,
+        "p50": 96.0,
+        "p75": 208.0,
+        "p90": 400.0,
+        "p99": 906.659999999998,
+        "max": 2314.0
+      },
+      "activity_bins": {
+        "1-20": {
+          "users": 86,
+          "share": 0.014238
+        },
+        "21-50": {
+          "users": 1707,
+          "share": 0.282616
+        },
+        "51-100": {
+          "users": 1338,
+          "share": 0.221523
+        },
+        "101-200": {
+          "users": 1331,
+          "share": 0.220364
+        },
+        "201-500": {
+          "users": 1182,
+          "share": 0.195695
+        },
+        "501-1000": {
+          "users": 356,
+          "share": 0.05894
+        },
+        "1000+": {
+          "users": 40,
+          "share": 0.006623
+        }
+      }
+    },
+    "movies": {
+      "ratings_per_movie": {
+        "count": 3706,
+        "mean": 269.8891,
+        "std": 384.0478,
+        "min": 1.0,
+        "p25": 33.0,
+        "p50": 123.5,
+        "p75": 350.0,
+        "p90": 729.5,
+        "p99": 1784.8999999999996,
+        "max": 3428.0
+      },
+      "mean_rating_per_movie": {
+        "count": 3706,
+        "mean": 3.2389,
+        "std": 0.6729,
+        "min": 1.0,
+        "p25": 2.8227047828477185,
+        "p50": 3.331546012467065,
+        "p75": 3.740740740740741,
+        "p90": 4.0,
+        "p99": 4.426875934892143,
+        "max": 5.0
+      },
+      "popularity_bins": {
+        "1-10": {
+          "movies": 473,
+          "share": 0.127631
+        },
+        "11-50": {
+          "movies": 734,
+          "share": 0.198057
+        },
+        "51-100": {
+          "movies": 493,
+          "share": 0.133028
+        },
+        "101-500": {
+          "movies": 1389,
+          "share": 0.374798
+        },
+        "501-1000": {
+          "movies": 410,
+          "share": 0.110631
+        },
+        "1000+": {
+          "movies": 207,
+          "share": 0.055855
+        }
+      }
+    },
+    "genres": {
+      "n_genres": 18,
+      "top_by_ratings": [
+        {
+          "genre": "Comedy",
+          "n_ratings": 356580,
+          "n_movies_in_catalog": 1200,
+          "mean_rating": 3.5221,
+          "positive_ratio": 0.5523
+        },
+        {
+          "genre": "Drama",
+          "n_ratings": 354529,
+          "n_movies_in_catalog": 1603,
+          "mean_rating": 3.7663,
+          "positive_ratio": 0.6443
+        },
+        {
+          "genre": "Action",
+          "n_ratings": 257457,
+          "n_movies_in_catalog": 503,
+          "mean_rating": 3.4912,
+          "positive_ratio": 0.539
+        },
+        {
+          "genre": "Thriller",
+          "n_ratings": 189680,
+          "n_movies_in_catalog": 492,
+          "mean_rating": 3.5705,
+          "positive_ratio": 0.5705
+        },
+        {
+          "genre": "Sci-Fi",
+          "n_ratings": 157294,
+          "n_movies_in_catalog": 276,
+          "mean_rating": 3.4665,
+          "positive_ratio": 0.5289
+        }
+      ],
+      "highest_mean_rating": [
+        {
+          "genre": "Film-Noir",
+          "mean_rating": 4.0752,
+          "n_ratings": 18261
+        },
+        {
+          "genre": "Documentary",
+          "mean_rating": 3.9331,
+          "n_ratings": 7910
+        },
+        {
+          "genre": "War",
+          "mean_rating": 3.8933,
+          "n_ratings": 68527
+        },
+        {
+          "genre": "Drama",
+          "mean_rating": 3.7663,
+          "n_ratings": 354529
+        },
+        {
+          "genre": "Crime",
+          "mean_rating": 3.7087,
+          "n_ratings": 79541
+        }
+      ]
+    },
+    "demographics": {
+      "gender": {
+        "M": {
+          "count": 4331,
+          "share": 0.717053
+        },
+        "F": {
+          "count": 1709,
+          "share": 0.282947
+        }
+      },
+      "age": [
+        {
+          "age_label": "Under 18",
+          "count": 222,
+          "share": 0.036755
+        },
+        {
+          "age_label": "18-24",
+          "count": 1103,
+          "share": 0.182616
+        },
+        {
+          "age_label": "25-34",
+          "count": 2096,
+          "share": 0.34702
+        },
+        {
+          "age_label": "35-44",
+          "count": 1193,
+          "share": 0.197517
+        },
+        {
+          "age_label": "45-49",
+          "count": 550,
+          "share": 0.09106
+        },
+        {
+          "age_label": "50-55",
+          "count": 496,
+          "share": 0.082119
+        },
+        {
+          "age_label": "56+",
+          "count": 380,
+          "share": 0.062914
+        }
+      ],
+      "top_occupations": [
+        {
+          "occupation": "college/grad student",
+          "count": 759,
+          "share": 0.125662
+        },
+        {
+          "occupation": "other/not specified",
+          "count": 711,
+          "share": 0.117715
+        },
+        {
+          "occupation": "executive/managerial",
+          "count": 679,
+          "share": 0.112417
+        },
+        {
+          "occupation": "academic/educator",
+          "count": 528,
+          "share": 0.087417
+        },
+        {
+          "occupation": "technician/engineer",
+          "count": 502,
+          "share": 0.083113
+        }
+      ]
+    },
+    "time": {
+      "n_months": 35,
+      "first_month": "2000-04",
+      "last_month": "2003-02",
+      "peak_month": "2000-11",
+      "peak_month_ratings": 290793
+    }
+  },
+  "artifacts": {
+    "processed": {
+      "ratings": "D:\\Desktop\\实习投递\\项目岗位分流\\算法\\suanfa\\data\\processed\\ratings.parquet",
+      "movies": "D:\\Desktop\\实习投递\\项目岗位分流\\算法\\suanfa\\data\\processed\\movies.parquet",
+      "users": "D:\\Desktop\\实习投递\\项目岗位分流\\算法\\suanfa\\data\\processed\\users.parquet"
+    },
+    "tables": {
+      "rating_distribution": "D:\\Desktop\\实习投递\\项目岗位分流\\算法\\suanfa\\reports\\experiment_results\\batch1_rating_distribution.csv",
+      "user_activity_bins": "D:\\Desktop\\实习投递\\项目岗位分流\\算法\\suanfa\\reports\\experiment_results\\batch1_user_activity_bins.csv",
+      "movie_popularity_bins": "D:\\Desktop\\实习投递\\项目岗位分流\\算法\\suanfa\\reports\\experiment_results\\batch1_movie_popularity_bins.csv",
+      "genre_stats": "D:\\Desktop\\实习投递\\项目岗位分流\\算法\\suanfa\\reports\\experiment_results\\batch1_genre_stats.csv",
+      "monthly_activity": "D:\\Desktop\\实习投递\\项目岗位分流\\算法\\suanfa\\reports\\experiment_results\\batch1_monthly_activity.csv",
+      "gender_distribution": "D:\\Desktop\\实习投递\\项目岗位分流\\算法\\suanfa\\reports\\experiment_results\\batch1_gender_distribution.csv",
+      "age_distribution": "D:\\Desktop\\实习投递\\项目岗位分流\\算法\\suanfa\\reports\\experiment_results\\batch1_age_distribution.csv",
+      "occupation_distribution": "D:\\Desktop\\实习投递\\项目岗位分流\\算法\\suanfa\\reports\\experiment_results\\batch1_occupation_distribution.csv",
+      "top_popular_movies": "D:\\Desktop\\实习投递\\项目岗位分流\\算法\\suanfa\\reports\\experiment_results\\batch1_top_popular_movies.csv",
+      "top_rated_movies": "D:\\Desktop\\实习投递\\项目岗位分流\\算法\\suanfa\\reports\\experiment_results\\batch1_top_rated_movies.csv"
+    },
+    "figures": [
+      "D:\\Desktop\\实习投递\\项目岗位分流\\算法\\suanfa\\reports\\figures\\fig01_rating_distribution.png",
+      "D:\\Desktop\\实习投递\\项目岗位分流\\算法\\suanfa\\reports\\figures\\fig02_monthly_activity.png",
+      "D:\\Desktop\\实习投递\\项目岗位分流\\算法\\suanfa\\reports\\figures\\fig03_user_activity.png",
+      "D:\\Desktop\\实习投递\\项目岗位分流\\算法\\suanfa\\reports\\figures\\fig04_movie_popularity.png",
+      "D:\\Desktop\\实习投递\\项目岗位分流\\算法\\suanfa\\reports\\figures\\fig05_genre_distribution.png",
+      "D:\\Desktop\\实习投递\\项目岗位分流\\算法\\suanfa\\reports\\figures\\fig06_genre_mean_rating.png",
+      "D:\\Desktop\\实习投递\\项目岗位分流\\算法\\suanfa\\reports\\figures\\fig07_user_demographics.png"
+    ]
+  }
+}

@@ -1,0 +1,16 @@
+pandas==3.1.0
+numpy==2.5.3
+scipy==1.18.1
+scikit-learn==1.9.1
+implicit==0.7.3
+lightgbm==4.7.0
+SQLAlchemy==2.1.9
+streamlit==1.67.0
+matplotlib==3.11.2
+seaborn==0.13.2
+PyYAML==6.0.3
+pyarrow==26.0.1
+pytest==9.1.1
+joblib==1.6.0
+tqdm==4.70.1
+certifi==2026.7.22

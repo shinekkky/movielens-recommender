@@ -1,0 +1,1201 @@
+﻿algorithm,user_id,movie_id,title,score,rank
+popular,1,2858,American Beauty (1999),2627.0,1
+popular,1,1196,Star Wars: Episode V - The Empire Strikes Back (1980),2303.0,2
+popular,1,1198,Raiders of the Lost Ark (1981),2055.0,3
+popular,1,593,"Silence of the Lambs, The (1991)",2003.0,4
+popular,1,1210,Star Wars: Episode VI - Return of the Jedi (1983),1960.0,5
+popular,1,2571,"Matrix, The (1999)",1959.0,6
+popular,1,589,Terminator 2: Judgment Day (1991),1872.0,7
+popular,1,318,"Shawshank Redemption, The (1994)",1816.0,8
+popular,1,858,"Godfather, The (1972)",1804.0,9
+popular,1,110,Braveheart (1995),1788.0,10
+popular,1,1617,L.A. Confidential (1997),1665.0,11
+popular,1,2396,Shakespeare in Love (1998),1631.0,12
+popular,1,2997,Being John Malkovich (1999),1569.0,13
+popular,1,480,Jurassic Park (1993),1557.0,14
+popular,1,296,Pulp Fiction (1994),1532.0,15
+popular,1,1240,"Terminator, The (1984)",1479.0,16
+popular,1,1265,Groundhog Day (1993),1463.0,17
+popular,1,1,Toy Story (1995),1456.0,18
+popular,1,356,Forrest Gump (1994),1449.0,19
+popular,1,1214,Alien (1979),1444.0,20
+popular,2,260,Star Wars: Episode IV - A New Hope (1977),2384.0,1
+popular,2,527,Schindler's List (1993),1852.0,2
+popular,2,608,Fargo (1996),1843.0,3
+popular,2,858,"Godfather, The (1972)",1804.0,4
+popular,2,1197,"Princess Bride, The (1987)",1743.0,5
+popular,2,2762,"Sixth Sense, The (1999)",1742.0,6
+popular,2,1270,Back to the Future (1985),1712.0,7
+popular,2,1617,L.A. Confidential (1997),1665.0,8
+popular,2,2997,Being John Malkovich (1999),1569.0,9
+popular,2,296,Pulp Fiction (1994),1532.0,10
+popular,2,1240,"Terminator, The (1984)",1479.0,11
+popular,2,1,Toy Story (1995),1456.0,12
+popular,2,1214,Alien (1979),1444.0,13
+popular,2,1097,E.T. the Extra-Terrestrial (1982),1442.0,14
+popular,2,1580,Men in Black (1997),1442.0,15
+popular,2,50,"Usual Suspects, The (1995)",1390.0,16
+popular,2,2716,Ghostbusters (1984),1338.0,17
+popular,2,541,Blade Runner (1982),1304.0,18
+popular,2,1221,"Godfather: Part II, The (1974)",1279.0,19
+popular,2,1200,Aliens (1986),1269.0,20
+popular,3,2028,Saving Private Ryan (1998),2064.0,1
+popular,3,2571,"Matrix, The (1999)",1959.0,2
+popular,3,589,Terminator 2: Judgment Day (1991),1872.0,3
+popular,3,527,Schindler's List (1993),1852.0,4
+popular,3,608,Fargo (1996),1843.0,5
+popular,3,318,"Shawshank Redemption, The (1994)",1816.0,6
+popular,3,858,"Godfather, The (1972)",1804.0,7
+popular,3,110,Braveheart (1995),1788.0,8
+popular,3,2762,"Sixth Sense, The (1999)",1742.0,9
+popular,3,1270,Back to the Future (1985),1712.0,10
+popular,3,1617,L.A. Confidential (1997),1665.0,11
+popular,3,2396,Shakespeare in Love (1998),1631.0,12
+popular,3,296,Pulp Fiction (1994),1532.0,13
+popular,3,1240,"Terminator, The (1984)",1479.0,14
+popular,3,1265,Groundhog Day (1993),1463.0,15
+popular,3,1,Toy Story (1995),1456.0,16
+popular,3,356,Forrest Gump (1994),1449.0,17
+popular,3,1214,Alien (1979),1444.0,18
+popular,3,1097,E.T. the Extra-Terrestrial (1982),1442.0,19
+popular,3,457,"Fugitive, The (1993)",1428.0,20
+popular,4,2858,American Beauty (1999),2627.0,1
+popular,4,593,"Silence of the Lambs, The (1991)",2003.0,2
+popular,4,2571,"Matrix, The (1999)",1959.0,3
+popular,4,589,Terminator 2: Judgment Day (1991),1872.0,4
+popular,4,527,Schindler's List (1993),1852.0,5
+popular,4,608,Fargo (1996),1843.0,6
+popular,4,318,"Shawshank Redemption, The (1994)",1816.0,7
+popular,4,858,"Godfather, The (1972)",1804.0,8
+popular,4,110,Braveheart (1995),1788.0,9
+popular,4,1197,"Princess Bride, The (1987)",1743.0,10
+popular,4,2762,"Sixth Sense, The (1999)",1742.0,11
+popular,4,1270,Back to the Future (1985),1712.0,12
+popular,4,1617,L.A. Confidential (1997),1665.0,13
+popular,4,2396,Shakespeare in Love (1998),1631.0,14
+popular,4,2997,Being John Malkovich (1999),1569.0,15
+popular,4,296,Pulp Fiction (1994),1532.0,16
+popular,4,1265,Groundhog Day (1993),1463.0,17
+popular,4,1,Toy Story (1995),1456.0,18
+popular,4,356,Forrest Gump (1994),1449.0,19
+popular,4,1580,Men in Black (1997),1442.0,20
+popular,5,260,Star Wars: Episode IV - A New Hope (1977),2384.0,1
+popular,5,1196,Star Wars: Episode V - The Empire Strikes Back (1980),2303.0,2
+popular,5,1198,Raiders of the Lost Ark (1981),2055.0,3
+popular,5,1210,Star Wars: Episode VI - Return of the Jedi (1983),1960.0,4
+popular,5,589,Terminator 2: Judgment Day (1991),1872.0,5
+popular,5,527,Schindler's List (1993),1852.0,6
+popular,5,858,"Godfather, The (1972)",1804.0,7
+popular,5,110,Braveheart (1995),1788.0,8
+popular,5,1197,"Princess Bride, The (1987)",1743.0,9
+popular,5,1270,Back to the Future (1985),1712.0,10
+popular,5,2396,Shakespeare in Love (1998),1631.0,11
+popular,5,480,Jurassic Park (1993),1557.0,12
+popular,5,1240,"Terminator, The (1984)",1479.0,13
+popular,5,1265,Groundhog Day (1993),1463.0,14
+popular,5,1,Toy Story (1995),1456.0,15
+popular,5,1214,Alien (1979),1444.0,16
+popular,5,1097,E.T. the Extra-Terrestrial (1982),1442.0,17
+popular,5,1580,Men in Black (1997),1442.0,18
+popular,5,457,"Fugitive, The (1993)",1428.0,19
+popular,5,1193,One Flew Over the Cuckoo's Nest (1975),1346.0,20
+popular,6,260,Star Wars: Episode IV - A New Hope (1977),2384.0,1
+popular,6,1196,Star Wars: Episode V - The Empire Strikes Back (1980),2303.0,2
+popular,6,2028,Saving Private Ryan (1998),2064.0,3
+popular,6,1198,Raiders of the Lost Ark (1981),2055.0,4
+popular,6,593,"Silence of the Lambs, The (1991)",2003.0,5
+popular,6,2571,"Matrix, The (1999)",1959.0,6
+popular,6,589,Terminator 2: Judgment Day (1991),1872.0,7
+popular,6,527,Schindler's List (1993),1852.0,8
+popular,6,608,Fargo (1996),1843.0,9
+popular,6,318,"Shawshank Redemption, The (1994)",1816.0,10
+popular,6,858,"Godfather, The (1972)",1804.0,11
+popular,6,110,Braveheart (1995),1788.0,12
+popular,6,1197,"Princess Bride, The (1987)",1743.0,13
+popular,6,2762,"Sixth Sense, The (1999)",1742.0,14
+popular,6,1270,Back to the Future (1985),1712.0,15
+popular,6,1617,L.A. Confidential (1997),1665.0,16
+popular,6,2997,Being John Malkovich (1999),1569.0,17
+popular,6,480,Jurassic Park (1993),1557.0,18
+popular,6,1240,"Terminator, The (1984)",1479.0,19
+popular,6,1265,Groundhog Day (1993),1463.0,20
+popular,7,2858,American Beauty (1999),2627.0,1
+popular,7,260,Star Wars: Episode IV - A New Hope (1977),2384.0,2
+popular,7,1198,Raiders of the Lost Ark (1981),2055.0,3
+popular,7,593,"Silence of the Lambs, The (1991)",2003.0,4
+popular,7,1210,Star Wars: Episode VI - Return of the Jedi (1983),1960.0,5
+popular,7,527,Schindler's List (1993),1852.0,6
+popular,7,608,Fargo (1996),1843.0,7
+popular,7,318,"Shawshank Redemption, The (1994)",1816.0,8
+popular,7,858,"Godfather, The (1972)",1804.0,9
+popular,7,1197,"Princess Bride, The (1987)",1743.0,10
+popular,7,2762,"Sixth Sense, The (1999)",1742.0,11
+popular,7,1617,L.A. Confidential (1997),1665.0,12
+popular,7,2396,Shakespeare in Love (1998),1631.0,13
+popular,7,2997,Being John Malkovich (1999),1569.0,14
+popular,7,296,Pulp Fiction (1994),1532.0,15
+popular,7,1240,"Terminator, The (1984)",1479.0,16
+popular,7,1265,Groundhog Day (1993),1463.0,17
+popular,7,1,Toy Story (1995),1456.0,18
+popular,7,356,Forrest Gump (1994),1449.0,19
+popular,7,1214,Alien (1979),1444.0,20
+popular,8,260,Star Wars: Episode IV - A New Hope (1977),2384.0,1
+popular,8,1196,Star Wars: Episode V - The Empire Strikes Back (1980),2303.0,2
+popular,8,1198,Raiders of the Lost Ark (1981),2055.0,3
+popular,8,593,"Silence of the Lambs, The (1991)",2003.0,4
+popular,8,318,"Shawshank Redemption, The (1994)",1816.0,5
+popular,8,858,"Godfather, The (1972)",1804.0,6
+popular,8,1197,"Princess Bride, The (1987)",1743.0,7
+popular,8,2762,"Sixth Sense, The (1999)",1742.0,8
+popular,8,1270,Back to the Future (1985),1712.0,9
+popular,8,1617,L.A. Confidential (1997),1665.0,10
+popular,8,2997,Being John Malkovich (1999),1569.0,11
+popular,8,1240,"Terminator, The (1984)",1479.0,12
+popular,8,1,Toy Story (1995),1456.0,13
+popular,8,356,Forrest Gump (1994),1449.0,14
+popular,8,1214,Alien (1979),1444.0,15
+popular,8,1097,E.T. the Extra-Terrestrial (1982),1442.0,16
+popular,8,457,"Fugitive, The (1993)",1428.0,17
+popular,8,50,"Usual Suspects, The (1995)",1390.0,18
+popular,8,1193,One Flew Over the Cuckoo's Nest (1975),1346.0,19
+popular,8,2716,Ghostbusters (1984),1338.0,20
+popular,9,260,Star Wars: Episode IV - A New Hope (1977),2384.0,1
+popular,9,1196,Star Wars: Episode V - The Empire Strikes Back (1980),2303.0,2
+popular,9,1198,Raiders of the Lost Ark (1981),2055.0,3
+popular,9,589,Terminator 2: Judgment Day (1991),1872.0,4
+popular,9,858,"Godfather, The (1972)",1804.0,5
+popular,9,110,Braveheart (1995),1788.0,6
+popular,9,1197,"Princess Bride, The (1987)",1743.0,7
+popular,9,1270,Back to the Future (1985),1712.0,8
+popular,9,2396,Shakespeare in Love (1998),1631.0,9
+popular,9,2997,Being John Malkovich (1999),1569.0,10
+popular,9,480,Jurassic Park (1993),1557.0,11
+popular,9,296,Pulp Fiction (1994),1532.0,12
+popular,9,1240,"Terminator, The (1984)",1479.0,13
+popular,9,356,Forrest Gump (1994),1449.0,14
+popular,9,1214,Alien (1979),1444.0,15
+popular,9,1097,E.T. the Extra-Terrestrial (1982),1442.0,16
+popular,9,1580,Men in Black (1997),1442.0,17
+popular,9,1193,One Flew Over the Cuckoo's Nest (1975),1346.0,18
+popular,9,2716,Ghostbusters (1984),1338.0,19
+popular,9,541,Blade Runner (1982),1304.0,20
+popular,10,260,Star Wars: Episode IV - A New Hope (1977),2384.0,1
+popular,10,1196,Star Wars: Episode V - The Empire Strikes Back (1980),2303.0,2
+popular,10,2028,Saving Private Ryan (1998),2064.0,3
+popular,10,593,"Silence of the Lambs, The (1991)",2003.0,4
+popular,10,2571,"Matrix, The (1999)",1959.0,5
+popular,10,527,Schindler's List (1993),1852.0,6
+popular,10,608,Fargo (1996),1843.0,7
+popular,10,318,"Shawshank Redemption, The (1994)",1816.0,8
+popular,10,1617,L.A. Confidential (1997),1665.0,9
+popular,10,296,Pulp Fiction (1994),1532.0,10
+popular,10,1240,"Terminator, The (1984)",1479.0,11
+popular,10,1097,E.T. the Extra-Terrestrial (1982),1442.0,12
+popular,10,457,"Fugitive, The (1993)",1428.0,13
+popular,10,50,"Usual Suspects, The (1995)",1390.0,14
+popular,10,1193,One Flew Over the Cuckoo's Nest (1975),1346.0,15
+popular,10,1221,"Godfather: Part II, The (1974)",1279.0,16
+popular,10,1200,Aliens (1986),1269.0,17
+popular,10,1259,Stand by Me (1986),1251.0,18
+popular,10,3578,Gladiator (2000),1199.0,19
+popular,10,1213,GoodFellas (1990),1191.0,20
+item_cf,1,1198,Raiders of the Lost Ark (1981),9.732233047485352,1
+item_cf,1,1196,Star Wars: Episode V - The Empire Strikes Back (1980),9.127790451049805,2
+item_cf,1,318,"Shawshank Redemption, The (1994)",8.8013277053833,3
+item_cf,1,593,"Silence of the Lambs, The (1991)",8.002289772033691,4
+item_cf,1,1,Toy Story (1995),7.4429802894592285,5
+item_cf,1,296,Pulp Fiction (1994),6.365323543548584,6
+item_cf,1,2858,American Beauty (1999),6.065162658691406,7
+item_cf,1,1259,Stand by Me (1986),5.727342128753662,8
+item_cf,1,858,"Godfather, The (1972)",5.624091148376465,9
+item_cf,1,1265,Groundhog Day (1993),5.523078918457031,10
+item_cf,1,1136,Monty Python and the Holy Grail (1974),5.351979732513428,11
+item_cf,1,1307,When Harry Met Sally... (1989),5.284292697906494,12
+item_cf,1,1210,Star Wars: Episode VI - Return of the Jedi (1983),5.226555824279785,13
+item_cf,1,1225,Amadeus (1984),4.95105504989624,14
+item_cf,1,1291,Indiana Jones and the Last Crusade (1989),4.884922027587891,15
+item_cf,1,110,Braveheart (1995),4.858602046966553,16
+item_cf,1,457,"Fugitive, The (1993)",4.857515811920166,17
+item_cf,1,1617,L.A. Confidential (1997),4.825967788696289,18
+item_cf,1,2716,Ghostbusters (1984),4.6944899559021,19
+item_cf,1,2396,Shakespeare in Love (1998),4.61435079574585,20
+item_cf,2,260,Star Wars: Episode IV - A New Hope (1977),13.647773742675781,1
+item_cf,2,527,Schindler's List (1993),12.933455467224121,2
+item_cf,2,608,Fargo (1996),12.908878326416016,3
+item_cf,2,858,"Godfather, The (1972)",11.884052276611328,4
+item_cf,2,1036,Die Hard (1988),11.829512596130371,5
+item_cf,2,296,Pulp Fiction (1994),10.803168296813965,6
+item_cf,2,1617,L.A. Confidential (1997),10.351217269897461,7
+item_cf,2,1270,Back to the Future (1985),10.220890045166016,8
+item_cf,2,1291,Indiana Jones and the Last Crusade (1989),9.894454956054688,9
+item_cf,2,1097,E.T. the Extra-Terrestrial (1982),9.675680160522461,10
+item_cf,2,1240,"Terminator, The (1984)",9.546049118041992,11
+item_cf,2,1580,Men in Black (1997),9.38984489440918,12
+item_cf,2,2762,"Sixth Sense, The (1999)",9.074021339416504,13
+item_cf,2,2000,Lethal Weapon (1987),8.987767219543457,14
+item_cf,2,1197,"Princess Bride, The (1987)",8.936887741088867,15
+item_cf,2,1704,Good Will Hunting (1997),8.642585754394531,16
+item_cf,2,1,Toy Story (1995),8.56619930267334,17
+item_cf,2,50,"Usual Suspects, The (1995)",8.415777206420898,18
+item_cf,2,377,Speed (1994),8.166643142700195,19
+item_cf,2,1214,Alien (1979),7.570486068725586,20
+item_cf,3,1036,Die Hard (1988),8.232475280761719,1
+item_cf,3,2000,Lethal Weapon (1987),7.804337501525879,2
+item_cf,3,1270,Back to the Future (1985),7.607728958129883,3
+item_cf,3,457,"Fugitive, The (1993)",6.884252548217773,4
+item_cf,3,2571,"Matrix, The (1999)",6.789389133453369,5
+item_cf,3,592,Batman (1989),6.370520114898682,6
+item_cf,3,858,"Godfather, The (1972)",6.354759693145752,7
+item_cf,3,1610,"Hunt for Red October, The (1990)",6.266279220581055,8
+item_cf,3,2028,Saving Private Ryan (1998),6.083615779876709,9
+item_cf,3,589,Terminator 2: Judgment Day (1991),5.949661731719971,10
+item_cf,3,110,Braveheart (1995),5.938340187072754,11
+item_cf,3,1240,"Terminator, The (1984)",5.768009662628174,12
+item_cf,3,1,Toy Story (1995),5.728917121887207,13
+item_cf,3,1214,Alien (1979),5.688327789306641,14
+item_cf,3,2716,Ghostbusters (1984),5.601478576660156,15
+item_cf,3,1259,Stand by Me (1986),5.363577842712402,16
+item_cf,3,608,Fargo (1996),4.963144302368164,17
+item_cf,3,2916,Total Recall (1990),4.891354084014893,18
+item_cf,3,1200,Aliens (1986),4.754924297332764,19
+item_cf,3,1097,E.T. the Extra-Terrestrial (1982),4.587828636169434,20
+item_cf,4,1200,Aliens (1986),5.360751152038574,1
+item_cf,4,2571,"Matrix, The (1999)",5.039318084716797,2
+item_cf,4,589,Terminator 2: Judgment Day (1991),4.985925197601318,3
+item_cf,4,858,"Godfather, The (1972)",4.934230804443359,4
+item_cf,4,1291,Indiana Jones and the Last Crusade (1989),4.825470447540283,5
+item_cf,4,1036,Die Hard (1988),4.732240200042725,6
+item_cf,4,457,"Fugitive, The (1993)",4.625547409057617,7
+item_cf,4,1197,"Princess Bride, The (1987)",4.510693550109863,8
+item_cf,4,110,Braveheart (1995),4.196953296661377,9
+item_cf,4,2000,Lethal Weapon (1987),4.046271800994873,10
+item_cf,4,1221,"Godfather: Part II, The (1974)",3.941847801208496,11
+item_cf,4,1610,"Hunt for Red October, The (1990)",3.8561644554138184,12
+item_cf,4,1270,Back to the Future (1985),3.6968719959259033,13
+item_cf,4,593,"Silence of the Lambs, The (1991)",3.6880335807800293,14
+item_cf,4,1374,Star Trek: The Wrath of Khan (1982),3.6731760501861572,15
+item_cf,4,1580,Men in Black (1997),3.114760398864746,16
+item_cf,4,541,Blade Runner (1982),3.0703580379486084,17
+item_cf,4,1222,Full Metal Jacket (1987),2.8820648193359375,18
+item_cf,4,608,Fargo (1996),2.835908889770508,19
+item_cf,4,2916,Total Recall (1990),2.7646467685699463,20
+item_cf,5,1196,Star Wars: Episode V - The Empire Strikes Back (1980),10.115195274353027,1
+item_cf,5,1265,Groundhog Day (1993),9.607915878295898,2
+item_cf,5,235,Ed Wood (1994),8.970813751220703,3
+item_cf,5,527,Schindler's List (1993),8.876330375671387,4
+item_cf,5,2396,Shakespeare in Love (1998),8.555314064025879,5
+item_cf,5,260,Star Wars: Episode IV - A New Hope (1977),8.162534713745117,6
+item_cf,5,1198,Raiders of the Lost Ark (1981),8.105511665344238,7
+item_cf,5,778,Trainspotting (1996),7.983186721801758,8
+item_cf,5,1197,"Princess Bride, The (1987)",7.969049453735352,9
+item_cf,5,1358,Sling Blade (1996),7.8655314445495605,10
+item_cf,5,1673,Boogie Nights (1997),7.50022554397583,11
+item_cf,5,858,"Godfather, The (1972)",7.0725860595703125,12
+item_cf,5,589,Terminator 2: Judgment Day (1991),6.8466339111328125,13
+item_cf,5,1,Toy Story (1995),6.841550827026367,14
+item_cf,5,223,Clerks (1994),6.704952239990234,15
+item_cf,5,1641,"Full Monty, The (1997)",6.5056891441345215,16
+item_cf,5,1136,Monty Python and the Holy Grail (1974),6.281135559082031,17
+item_cf,5,1394,Raising Arizona (1987),6.185181140899658,18
+item_cf,5,457,"Fugitive, The (1993)",5.841969966888428,19
+item_cf,5,1094,"Crying Game, The (1992)",5.201303958892822,20
+item_cf,6,1307,When Harry Met Sally... (1989),5.877042293548584,1
+item_cf,6,1197,"Princess Bride, The (1987)",5.769480228424072,2
+item_cf,6,919,"Wizard of Oz, The (1939)",5.608651161193848,3
+item_cf,6,1198,Raiders of the Lost Ark (1981),5.391693115234375,4
+item_cf,6,1196,Star Wars: Episode V - The Empire Strikes Back (1980),5.1618332862854,5
+item_cf,6,1270,Back to the Future (1985),4.993269443511963,6
+item_cf,6,1097,E.T. the Extra-Terrestrial (1982),4.717614650726318,7
+item_cf,6,1022,Cinderella (1950),4.668642997741699,8
+item_cf,6,2080,Lady and the Tramp (1955),4.606078624725342,9
+item_cf,6,260,Star Wars: Episode IV - A New Hope (1977),4.602550506591797,10
+item_cf,6,356,Forrest Gump (1994),4.229530334472656,11
+item_cf,6,594,Snow White and the Seven Dwarfs (1937),4.130681037902832,12
+item_cf,6,2096,Sleeping Beauty (1959),4.082637786865234,13
+item_cf,6,457,"Fugitive, The (1993)",3.6650822162628174,14
+item_cf,6,1265,Groundhog Day (1993),3.6149179935455322,15
+item_cf,6,2087,Peter Pan (1953),3.609881639480591,16
+item_cf,6,318,"Shawshank Redemption, The (1994)",3.4605751037597656,17
+item_cf,6,2797,Big (1988),3.3770673274993896,18
+item_cf,6,1282,Fantasia (1940),3.3377695083618164,19
+item_cf,6,1029,Dumbo (1941),3.334022045135498,20
+item_cf,7,1198,Raiders of the Lost Ark (1981),8.208870887756348,1
+item_cf,7,1036,Die Hard (1988),7.993854999542236,2
+item_cf,7,260,Star Wars: Episode IV - A New Hope (1977),7.962353229522705,3
+item_cf,7,1240,"Terminator, The (1984)",7.833645820617676,4
+item_cf,7,1291,Indiana Jones and the Last Crusade (1989),7.005307197570801,5
+item_cf,7,1210,Star Wars: Episode VI - Return of the Jedi (1983),6.6963958740234375,6
+item_cf,7,2000,Lethal Weapon (1987),6.669318675994873,7
+item_cf,7,1200,Aliens (1986),6.548928737640381,8
+item_cf,7,593,"Silence of the Lambs, The (1991)",6.2925825119018555,9
+item_cf,7,1214,Alien (1979),6.057236194610596,10
+item_cf,7,780,Independence Day (ID4) (1996),5.3032026290893555,11
+item_cf,7,3256,Patriot Games (1992),5.044154167175293,12
+item_cf,7,1197,"Princess Bride, The (1987)",4.765989303588867,13
+item_cf,7,1370,Die Hard 2 (1990),4.597798824310303,14
+item_cf,7,380,True Lies (1994),4.585587024688721,15
+item_cf,7,318,"Shawshank Redemption, The (1994)",4.452343940734863,16
+item_cf,7,356,Forrest Gump (1994),4.255163192749023,17
+item_cf,7,1573,Face/Off (1997),4.088184833526611,18
+item_cf,7,592,Batman (1989),4.052286148071289,19
+item_cf,7,2762,"Sixth Sense, The (1999)",4.047055721282959,20
+item_cf,8,593,"Silence of the Lambs, The (1991)",18.131853103637695,1
+item_cf,8,318,"Shawshank Redemption, The (1994)",16.526321411132812,2
+item_cf,8,457,"Fugitive, The (1993)",14.35541820526123,3
+item_cf,8,1617,L.A. Confidential (1997),13.938238143920898,4
+item_cf,8,50,"Usual Suspects, The (1995)",13.811623573303223,5
+item_cf,8,1196,Star Wars: Episode V - The Empire Strikes Back (1980),13.584805488586426,6
+item_cf,8,1198,Raiders of the Lost Ark (1981),12.492828369140625,7
+item_cf,8,2762,"Sixth Sense, The (1999)",11.352171897888184,8
+item_cf,8,1358,Sling Blade (1996),10.37549877166748,9
+item_cf,8,260,Star Wars: Episode IV - A New Hope (1977),10.252570152282715,10
+item_cf,8,1610,"Hunt for Red October, The (1990)",10.18680191040039,11
+item_cf,8,356,Forrest Gump (1994),7.90798282623291,12
+item_cf,8,1240,"Terminator, The (1984)",7.769128799438477,13
+item_cf,8,1,Toy Story (1995),7.692548751831055,14
+item_cf,8,1089,Reservoir Dogs (1992),7.691720962524414,15
+item_cf,8,778,Trainspotting (1996),7.642104148864746,16
+item_cf,8,1036,Die Hard (1988),7.503213882446289,17
+item_cf,8,1197,"Princess Bride, The (1987)",7.474087715148926,18
+item_cf,8,2997,Being John Malkovich (1999),7.40395450592041,19
+item_cf,8,32,Twelve Monkeys (1995),7.38472843170166,20
+item_cf,9,296,Pulp Fiction (1994),18.396230697631836,1
+item_cf,9,1196,Star Wars: Episode V - The Empire Strikes Back (1980),15.121271133422852,2
+item_cf,9,1198,Raiders of the Lost Ark (1981),14.477100372314453,3
+item_cf,9,1197,"Princess Bride, The (1987)",12.455780982971191,4
+item_cf,9,260,Star Wars: Episode IV - A New Hope (1977),12.17143726348877,5
+item_cf,9,2997,Being John Malkovich (1999),12.108418464660645,6
+item_cf,9,2396,Shakespeare in Love (1998),11.826933860778809,7
+item_cf,9,110,Braveheart (1995),11.692524909973145,8
+item_cf,9,356,Forrest Gump (1994),10.745768547058105,9
+item_cf,9,589,Terminator 2: Judgment Day (1991),10.653006553649902,10
+item_cf,9,1270,Back to the Future (1985),9.645713806152344,11
+item_cf,9,858,"Godfather, The (1972)",9.265167236328125,12
+item_cf,9,1136,Monty Python and the Holy Grail (1974),8.198490142822266,13
+item_cf,9,32,Twelve Monkeys (1995),7.955774307250977,14
+item_cf,9,1394,Raising Arizona (1987),7.347114562988281,15
+item_cf,9,1580,Men in Black (1997),7.145462512969971,16
+item_cf,9,1610,"Hunt for Red October, The (1990)",6.466738224029541,17
+item_cf,9,1259,Stand by Me (1986),6.242851734161377,18
+item_cf,9,1097,E.T. the Extra-Terrestrial (1982),6.19809103012085,19
+item_cf,9,1641,"Full Monty, The (1997)",6.1947479248046875,20
+item_cf,10,1196,Star Wars: Episode V - The Empire Strikes Back (1980),37.22637939453125,1
+item_cf,10,260,Star Wars: Episode IV - A New Hope (1977),32.63298416137695,2
+item_cf,10,2571,"Matrix, The (1999)",26.17104148864746,3
+item_cf,10,1097,E.T. the Extra-Terrestrial (1982),24.06832504272461,4
+item_cf,10,2797,Big (1988),22.567289352416992,5
+item_cf,10,457,"Fugitive, The (1993)",19.267032623291016,6
+item_cf,10,593,"Silence of the Lambs, The (1991)",18.75002670288086,7
+item_cf,10,1240,"Terminator, The (1984)",18.634384155273438,8
+item_cf,10,318,"Shawshank Redemption, The (1994)",18.41977882385254,9
+item_cf,10,608,Fargo (1996),18.267471313476562,10
+item_cf,10,1036,Die Hard (1988),17.86446762084961,11
+item_cf,10,1136,Monty Python and the Holy Grail (1974),17.574142456054688,12
+item_cf,10,1200,Aliens (1986),17.42082405090332,13
+item_cf,10,2406,Romancing the Stone (1984),17.237985610961914,14
+item_cf,10,2916,Total Recall (1990),16.836929321289062,15
+item_cf,10,2028,Saving Private Ryan (1998),15.830018043518066,16
+item_cf,10,1610,"Hunt for Red October, The (1990)",15.820463180541992,17
+item_cf,10,1374,Star Trek: The Wrath of Khan (1982),15.603924751281738,18
+item_cf,10,1394,Raising Arizona (1987),14.268750190734863,19
+item_cf,10,296,Pulp Fiction (1994),14.17616081237793,20
+user_cf,1,1196,Star Wars: Episode V - The Empire Strikes Back (1980),8.130657196044922,1
+user_cf,1,1,Toy Story (1995),7.233513355255127,2
+user_cf,1,318,"Shawshank Redemption, The (1994)",7.165775299072266,3
+user_cf,1,593,"Silence of the Lambs, The (1991)",7.023313045501709,4
+user_cf,1,1210,Star Wars: Episode VI - Return of the Jedi (1983),6.882538795471191,5
+user_cf,1,1225,Amadeus (1984),6.381190299987793,6
+user_cf,1,1198,Raiders of the Lost Ark (1981),6.14052152633667,7
+user_cf,1,1259,Stand by Me (1986),5.577425956726074,8
+user_cf,1,2396,Shakespeare in Love (1998),5.320887088775635,9
+user_cf,1,457,"Fugitive, The (1993)",5.308165550231934,10
+user_cf,1,1291,Indiana Jones and the Last Crusade (1989),5.028457164764404,11
+user_cf,1,1704,Good Will Hunting (1997),4.828037738800049,12
+user_cf,1,953,It's a Wonderful Life (1946),4.658618450164795,13
+user_cf,1,1213,GoodFellas (1990),4.638808727264404,14
+user_cf,1,858,"Godfather, The (1972)",4.620858669281006,15
+user_cf,1,1968,"Breakfast Club, The (1985)",4.535993576049805,16
+user_cf,1,2716,Ghostbusters (1984),4.478779315948486,17
+user_cf,1,1307,When Harry Met Sally... (1989),4.453619956970215,18
+user_cf,1,2858,American Beauty (1999),4.450067520141602,19
+user_cf,1,356,Forrest Gump (1994),4.314643859863281,20
+user_cf,2,527,Schindler's List (1993),9.71817684173584,1
+user_cf,2,260,Star Wars: Episode IV - A New Hope (1977),8.66872501373291,2
+user_cf,2,1704,Good Will Hunting (1997),8.439532279968262,3
+user_cf,2,150,Apollo 13 (1995),7.949791431427002,4
+user_cf,2,2762,"Sixth Sense, The (1999)",7.533978462219238,5
+user_cf,2,1240,"Terminator, The (1984)",6.744151592254639,6
+user_cf,2,1961,Rain Man (1988),5.527018070220947,7
+user_cf,2,608,Fargo (1996),5.523543834686279,8
+user_cf,2,1036,Die Hard (1988),5.505969047546387,9
+user_cf,2,858,"Godfather, The (1972)",5.497546672821045,10
+user_cf,2,1617,L.A. Confidential (1997),5.482059001922607,11
+user_cf,2,2000,Lethal Weapon (1987),5.30483341217041,12
+user_cf,2,50,"Usual Suspects, The (1995)",5.290706634521484,13
+user_cf,2,296,Pulp Fiction (1994),5.1850905418396,14
+user_cf,2,1302,Field of Dreams (1989),5.160274505615234,15
+user_cf,2,1097,E.T. the Extra-Terrestrial (1982),5.104310989379883,16
+user_cf,2,3006,"Insider, The (1999)",4.808657646179199,17
+user_cf,2,1233,"Boat, The (Das Boot) (1981)",4.786603927612305,18
+user_cf,2,919,"Wizard of Oz, The (1939)",4.754827499389648,19
+user_cf,2,1674,Witness (1985),4.693338871002197,20
+user_cf,3,2028,Saving Private Ryan (1998),6.253688812255859,1
+user_cf,3,1270,Back to the Future (1985),5.788625717163086,2
+user_cf,3,592,Batman (1989),5.548361301422119,3
+user_cf,3,1259,Stand by Me (1986),5.524857997894287,4
+user_cf,3,2628,Star Wars: Episode I - The Phantom Menace (1999),5.417177200317383,5
+user_cf,3,1240,"Terminator, The (1984)",5.263652324676514,6
+user_cf,3,1214,Alien (1979),5.241052627563477,7
+user_cf,3,589,Terminator 2: Judgment Day (1991),5.166323184967041,8
+user_cf,3,110,Braveheart (1995),5.106404781341553,9
+user_cf,3,1376,Star Trek IV: The Voyage Home (1986),4.855993747711182,10
+user_cf,3,2916,Total Recall (1990),4.577029228210449,11
+user_cf,3,2571,"Matrix, The (1999)",4.38578462600708,12
+user_cf,3,1356,Star Trek: First Contact (1996),4.256189823150635,13
+user_cf,3,2987,Who Framed Roger Rabbit? (1988),4.131502628326416,14
+user_cf,3,919,"Wizard of Oz, The (1939)",4.068778991699219,15
+user_cf,3,858,"Godfather, The (1972)",4.066993236541748,16
+user_cf,3,1200,Aliens (1986),4.064801216125488,17
+user_cf,3,2716,Ghostbusters (1984),3.9653518199920654,18
+user_cf,3,349,Clear and Present Danger (1994),3.9550514221191406,19
+user_cf,3,1036,Die Hard (1988),3.9248206615448,20
+user_cf,4,858,"Godfather, The (1972)",11.01742935180664,1
+user_cf,4,589,Terminator 2: Judgment Day (1991),9.658353805541992,2
+user_cf,4,2571,"Matrix, The (1999)",9.234086990356445,3
+user_cf,4,457,"Fugitive, The (1993)",9.034976959228516,4
+user_cf,4,1036,Die Hard (1988),8.42355728149414,5
+user_cf,4,1200,Aliens (1986),7.704099178314209,6
+user_cf,4,1304,Butch Cassidy and the Sundance Kid (1969),7.1896257400512695,7
+user_cf,4,1197,"Princess Bride, The (1987)",6.79298734664917,8
+user_cf,4,1221,"Godfather: Part II, The (1974)",6.693266868591309,9
+user_cf,4,110,Braveheart (1995),6.625179767608643,10
+user_cf,4,1291,Indiana Jones and the Last Crusade (1989),5.5919270515441895,11
+user_cf,4,1610,"Hunt for Red October, The (1990)",5.205983638763428,12
+user_cf,4,2194,"Untouchables, The (1987)",4.881417274475098,13
+user_cf,4,1222,Full Metal Jacket (1987),4.841884136199951,14
+user_cf,4,969,"African Queen, The (1951)",4.205157279968262,15
+user_cf,4,2529,Planet of the Apes (1968),3.8373639583587646,16
+user_cf,4,1287,Ben-Hur (1959),3.6755940914154053,17
+user_cf,4,593,"Silence of the Lambs, The (1991)",3.5644264221191406,18
+user_cf,4,1242,Glory (1989),3.5307555198669434,19
+user_cf,4,1953,"French Connection, The (1971)",3.292823314666748,20
+user_cf,5,1060,Swingers (1996),7.313448429107666,1
+user_cf,5,1358,Sling Blade (1996),7.074031829833984,2
+user_cf,5,1265,Groundhog Day (1993),7.031090259552002,3
+user_cf,5,527,Schindler's List (1993),6.7970476150512695,4
+user_cf,5,778,Trainspotting (1996),6.703949451446533,5
+user_cf,5,223,Clerks (1994),6.489590644836426,6
+user_cf,5,1193,One Flew Over the Cuckoo's Nest (1975),6.348034381866455,7
+user_cf,5,3160,Magnolia (1999),6.196310043334961,8
+user_cf,5,1673,Boogie Nights (1997),6.063019752502441,9
+user_cf,5,235,Ed Wood (1994),5.934622764587402,10
+user_cf,5,1,Toy Story (1995),5.696774959564209,11
+user_cf,5,1094,"Crying Game, The (1992)",5.6786298751831055,12
+user_cf,5,1148,"Wrong Trousers, The (1993)",5.641937255859375,13
+user_cf,5,858,"Godfather, The (1972)",5.614656925201416,14
+user_cf,5,25,Leaving Las Vegas (1995),5.398004531860352,15
+user_cf,5,246,Hoop Dreams (1994),5.366501808166504,16
+user_cf,5,2396,Shakespeare in Love (1998),5.199496746063232,17
+user_cf,5,3114,Toy Story 2 (1999),5.068641185760498,18
+user_cf,5,2391,"Simple Plan, A (1998)",5.042276382446289,19
+user_cf,5,1834,"Spanish Prisoner, The (1997)",4.9684529304504395,20
+user_cf,6,899,Singin' in the Rain (1952),6.325424671173096,1
+user_cf,6,919,"Wizard of Oz, The (1939)",6.2802019119262695,2
+user_cf,6,2080,Lady and the Tramp (1955),6.2513628005981445,3
+user_cf,6,1307,When Harry Met Sally... (1989),5.787322044372559,4
+user_cf,6,1022,Cinderella (1950),5.646865367889404,5
+user_cf,6,356,Forrest Gump (1994),4.625021934509277,6
+user_cf,6,2096,Sleeping Beauty (1959),4.563323497772217,7
+user_cf,6,1197,"Princess Bride, The (1987)",4.351702690124512,8
+user_cf,6,920,Gone with the Wind (1939),4.135565280914307,9
+user_cf,6,1265,Groundhog Day (1993),3.9398980140686035,10
+user_cf,6,1029,Dumbo (1941),3.799323797225952,11
+user_cf,6,1282,Fantasia (1940),3.7407426834106445,12
+user_cf,6,2565,"King and I, The (1956)",3.63077974319458,13
+user_cf,6,3114,Toy Story 2 (1999),3.5796127319335938,14
+user_cf,6,1097,E.T. the Extra-Terrestrial (1982),3.5749616622924805,15
+user_cf,6,1270,Back to the Future (1985),3.5252959728240967,16
+user_cf,6,260,Star Wars: Episode IV - A New Hope (1977),3.502429962158203,17
+user_cf,6,2078,"Jungle Book, The (1967)",3.3707315921783447,18
+user_cf,6,1907,Mulan (1998),3.314969062805176,19
+user_cf,6,1721,Titanic (1997),3.133223056793213,20
+user_cf,7,1210,Star Wars: Episode VI - Return of the Jedi (1983),8.360368728637695,1
+user_cf,7,260,Star Wars: Episode IV - A New Hope (1977),7.4720048904418945,2
+user_cf,7,3256,Patriot Games (1992),6.730610370635986,3
+user_cf,7,2353,Enemy of the State (1998),6.541055679321289,4
+user_cf,7,1198,Raiders of the Lost Ark (1981),6.085363388061523,5
+user_cf,7,380,True Lies (1994),6.04304313659668,6
+user_cf,7,1356,Star Trek: First Contact (1996),5.698458671569824,7
+user_cf,7,858,"Godfather, The (1972)",5.636118412017822,8
+user_cf,7,1527,"Fifth Element, The (1997)",5.63349723815918,9
+user_cf,7,780,Independence Day (ID4) (1996),5.4037861824035645,10
+user_cf,7,1240,"Terminator, The (1984)",5.296034812927246,11
+user_cf,7,2058,"Negotiator, The (1998)",5.271799564361572,12
+user_cf,7,1370,Die Hard 2 (1990),5.069823741912842,13
+user_cf,7,1197,"Princess Bride, The (1987)",5.053284645080566,14
+user_cf,7,1200,Aliens (1986),4.9862775802612305,15
+user_cf,7,1573,Face/Off (1997),4.984390735626221,16
+user_cf,7,1608,Air Force One (1997),4.980128288269043,17
+user_cf,7,1214,Alien (1979),4.917758941650391,18
+user_cf,7,1036,Die Hard (1988),4.897522926330566,19
+user_cf,7,593,"Silence of the Lambs, The (1991)",4.5266499519348145,20
+user_cf,8,318,"Shawshank Redemption, The (1994)",11.67307186126709,1
+user_cf,8,593,"Silence of the Lambs, The (1991)",11.447500228881836,2
+user_cf,8,1617,L.A. Confidential (1997),9.085965156555176,3
+user_cf,8,457,"Fugitive, The (1993)",8.370833396911621,4
+user_cf,8,1358,Sling Blade (1996),7.839776515960693,5
+user_cf,8,2762,"Sixth Sense, The (1999)",7.787825584411621,6
+user_cf,8,1784,As Good As It Gets (1997),7.715760707855225,7
+user_cf,8,34,Babe (1995),7.582903861999512,8
+user_cf,8,50,"Usual Suspects, The (1995)",7.207818031311035,9
+user_cf,8,1610,"Hunt for Red October, The (1990)",6.995391845703125,10
+user_cf,8,356,Forrest Gump (1994),6.646500587463379,11
+user_cf,8,2997,Being John Malkovich (1999),6.402519226074219,12
+user_cf,8,2890,Three Kings (1999),6.205082893371582,13
+user_cf,8,32,Twelve Monkeys (1995),5.927392959594727,14
+user_cf,8,3160,Magnolia (1999),5.918483257293701,15
+user_cf,8,590,Dances with Wolves (1990),5.889788627624512,16
+user_cf,8,1923,There's Something About Mary (1998),5.591148376464844,17
+user_cf,8,47,Seven (Se7en) (1995),5.5392913818359375,18
+user_cf,8,1584,Contact (1997),5.499235153198242,19
+user_cf,8,3578,Gladiator (2000),5.492576599121094,20
+user_cf,9,296,Pulp Fiction (1994),12.570111274719238,1
+user_cf,9,2997,Being John Malkovich (1999),11.045101165771484,2
+user_cf,9,110,Braveheart (1995),9.51648235321045,3
+user_cf,9,356,Forrest Gump (1994),8.342021942138672,4
+user_cf,9,2396,Shakespeare in Love (1998),7.769223213195801,5
+user_cf,9,2329,American History X (1998),7.607563018798828,6
+user_cf,9,589,Terminator 2: Judgment Day (1991),6.527724266052246,7
+user_cf,9,34,Babe (1995),6.214327335357666,8
+user_cf,9,32,Twelve Monkeys (1995),5.853847026824951,9
+user_cf,9,3578,Gladiator (2000),5.538949489593506,10
+user_cf,9,590,Dances with Wolves (1990),5.455471038818359,11
+user_cf,9,1673,Boogie Nights (1997),5.44974422454834,12
+user_cf,9,1610,"Hunt for Red October, The (1990)",5.4254913330078125,13
+user_cf,9,1196,Star Wars: Episode V - The Empire Strikes Back (1980),5.413661956787109,14
+user_cf,9,3481,High Fidelity (2000),5.399811744689941,15
+user_cf,9,2580,Go (1999),5.176977157592773,16
+user_cf,9,2706,American Pie (1999),5.149134159088135,17
+user_cf,9,1625,"Game, The (1997)",5.065519332885742,18
+user_cf,9,1193,One Flew Over the Cuckoo's Nest (1975),4.809798240661621,19
+user_cf,9,2700,"South Park: Bigger, Longer and Uncut (1999)",4.77405309677124,20
+user_cf,10,1196,Star Wars: Episode V - The Empire Strikes Back (1980),15.537703514099121,1
+user_cf,10,260,Star Wars: Episode IV - A New Hope (1977),14.908086776733398,2
+user_cf,10,1097,E.T. the Extra-Terrestrial (1982),13.577157974243164,3
+user_cf,10,2571,"Matrix, The (1999)",13.071721076965332,4
+user_cf,10,2797,Big (1988),12.94162654876709,5
+user_cf,10,318,"Shawshank Redemption, The (1994)",12.906441688537598,6
+user_cf,10,1136,Monty Python and the Holy Grail (1974),12.673744201660156,7
+user_cf,10,1610,"Hunt for Red October, The (1990)",12.32055950164795,8
+user_cf,10,527,Schindler's List (1993),11.923501968383789,9
+user_cf,10,457,"Fugitive, The (1993)",11.882969856262207,10
+user_cf,10,2028,Saving Private Ryan (1998),11.39650821685791,11
+user_cf,10,1240,"Terminator, The (1984)",11.275533676147461,12
+user_cf,10,1036,Die Hard (1988),11.24743366241455,13
+user_cf,10,593,"Silence of the Lambs, The (1991)",11.2042236328125,14
+user_cf,10,2987,Who Framed Roger Rabbit? (1988),11.038870811462402,15
+user_cf,10,2640,Superman (1978),11.036190032958984,16
+user_cf,10,1259,Stand by Me (1986),11.007997512817383,17
+user_cf,10,1374,Star Trek: The Wrath of Khan (1982),10.992307662963867,18
+user_cf,10,1968,"Breakfast Club, The (1985)",10.638331413269043,19
+user_cf,10,733,"Rock, The (1996)",10.623974800109863,20
+als,1,3753,"Patriot, The (2000)",1.1318397521972656,1
+als,1,2081,"Little Mermaid, The (1989)",1.1249749660491943,2
+als,1,2100,Splash (1984),1.0881975889205933,3
+als,1,2087,Peter Pan (1953),1.0880122184753418,4
+als,1,2085,101 Dalmatians (1961),1.0807551145553589,5
+als,1,588,Aladdin (1992),1.047225832939148,6
+als,1,3578,Gladiator (2000),1.0344316959381104,7
+als,1,595,Beauty and the Beast (1991),1.0279062986373901,8
+als,1,2078,"Jungle Book, The (1967)",1.023303747177124,9
+als,1,1148,"Wrong Trousers, The (1993)",1.0211832523345947,10
+als,1,2336,Elizabeth (1998),1.0210132598876953,11
+als,1,1784,As Good As It Gets (1997),1.0197227001190186,12
+als,1,858,"Godfather, The (1972)",1.0178172588348389,13
+als,1,899,Singin' in the Rain (1952),1.0174514055252075,14
+als,1,1210,Star Wars: Episode VI - Return of the Jedi (1983),1.0171303749084473,15
+als,1,2858,American Beauty (1999),1.0150461196899414,16
+als,1,2987,Who Framed Roger Rabbit? (1988),1.0150208473205566,17
+als,1,2080,Lady and the Tramp (1955),1.014319896697998,18
+als,1,1196,Star Wars: Episode V - The Empire Strikes Back (1980),1.0108282566070557,19
+als,1,110,Braveheart (1995),1.0097607374191284,20
+als,2,342,Muriel's Wedding (1994),1.20334792137146,1
+als,2,800,Lone Star (1996),1.196614384651184,2
+als,2,3148,"Cider House Rules, The (1999)",1.1963424682617188,3
+als,2,1946,Marty (1955),1.1932109594345093,4
+als,2,1947,West Side Story (1961),1.1776416301727295,5
+als,2,3386,JFK (1991),1.158274531364441,6
+als,2,1964,Klute (1971),1.1356205940246582,7
+als,2,898,"Philadelphia Story, The (1940)",1.1291906833648682,8
+als,2,1625,"Game, The (1997)",1.1242927312850952,9
+als,2,1272,Patton (1970),1.122336506843567,10
+als,2,497,Much Ado About Nothing (1993),1.109700322151184,11
+als,2,3044,Dead Again (1991),1.1074495315551758,12
+als,2,474,In the Line of Fire (1993),1.1072807312011719,13
+als,2,454,"Firm, The (1993)",1.1037541627883911,14
+als,2,2966,"Straight Story, The (1999)",1.1026685237884521,15
+als,2,3551,Marathon Man (1976),1.1026110649108887,16
+als,2,1950,In the Heat of the Night (1967),1.098918080329895,17
+als,2,3062,"Longest Day, The (1962)",1.0964852571487427,18
+als,2,3362,Dog Day Afternoon (1975),1.093034267425537,19
+als,2,1694,"Apostle, The (1997)",1.0928996801376343,20
+als,3,3000,"Princess Mononoke, The (Mononoke Hime) (1997)",1.1676385402679443,1
+als,3,2161,"NeverEnding Story, The (1984)",1.0879781246185303,2
+als,3,1954,Rocky (1976),1.0660362243652344,3
+als,3,1101,Top Gun (1986),1.0638251304626465,4
+als,3,3082,"World Is Not Enough, The (1999)",1.0615521669387817,5
+als,3,592,Batman (1989),1.0431334972381592,6
+als,3,2194,"Untouchables, The (1987)",1.0384100675582886,7
+als,3,3623,Mission: Impossible 2 (2000),1.0266845226287842,8
+als,3,1148,"Wrong Trousers, The (1993)",1.0227818489074707,9
+als,3,1073,Willy Wonka and the Chocolate Factory (1971),1.0198158025741577,10
+als,3,3448,"Good Morning, Vietnam (1987)",1.0155465602874756,11
+als,3,1258,"Shining, The (1980)",1.0151984691619873,12
+als,3,1036,Die Hard (1988),1.014920711517334,13
+als,3,10,GoldenEye (1995),1.0135622024536133,14
+als,3,3471,Close Encounters of the Third Kind (1977),1.0127735137939453,15
+als,3,1221,"Godfather: Part II, The (1974)",1.0078189373016357,16
+als,3,1242,Glory (1989),1.0064401626586914,17
+als,3,1387,Jaws (1975),1.0061993598937988,18
+als,3,1200,Aliens (1986),1.0047203302383423,19
+als,3,1097,E.T. the Extra-Terrestrial (1982),1.00375497341156,20
+als,4,1204,Lawrence of Arabia (1962),1.0280909538269043,1
+als,4,2019,Seven Samurai (The Magnificent Seven) (Shichinin no samurai) (1954),1.0186972618103027,2
+als,4,858,"Godfather, The (1972)",1.014292597770691,3
+als,4,1953,"French Connection, The (1971)",1.007162094116211,4
+als,4,1221,"Godfather: Part II, The (1974)",1.003479242324829,5
+als,4,750,Dr. Strangelove or: How I Learned to Stop Worrying and Love the Bomb (1963),1.0018351078033447,6
+als,4,924,2001: A Space Odyssey (1968),0.9989120364189148,7
+als,4,1262,"Great Escape, The (1963)",0.9972968697547913,8
+als,4,541,Blade Runner (1982),0.9965901374816895,9
+als,4,1304,Butch Cassidy and the Sundance Kid (1969),0.9937841892242432,10
+als,4,1193,One Flew Over the Cuckoo's Nest (1975),0.9925012588500977,11
+als,4,593,"Silence of the Lambs, The (1991)",0.991439700126648,12
+als,4,2944,"Dirty Dozen, The (1967)",0.9886153340339661,13
+als,4,1207,To Kill a Mockingbird (1962),0.9885096549987793,14
+als,4,527,Schindler's List (1993),0.9870744943618774,15
+als,4,1197,"Princess Bride, The (1987)",0.9850324392318726,16
+als,4,1225,Amadeus (1984),0.9850014448165894,17
+als,4,2858,American Beauty (1999),0.9848151206970215,18
+als,4,1961,Rain Man (1988),0.9831333160400391,19
+als,4,1206,"Clockwork Orange, A (1971)",0.980707049369812,20
+als,5,2966,"Straight Story, The (1999)",1.6227600574493408,1
+als,5,3783,Croupier (1998),1.3796348571777344,2
+als,5,2357,Central Station (Central do Brasil) (1998),1.3581461906433105,3
+als,5,3182,Mr. Death: The Rise and Fall of Fred A. Leuchter Jr. (1999),1.3501211404800415,4
+als,5,2155,"Slums of Beverly Hills, The (1998)",1.272688627243042,5
+als,5,2360,"Celebration, The (Festen) (1998)",1.2471119165420532,6
+als,5,1245,Miller's Crossing (1990),1.2445672750473022,7
+als,5,441,Dazed and Confused (1993),1.24074387550354,8
+als,5,1147,When We Were Kings (1996),1.2239453792572021,9
+als,5,1411,Hamlet (1996),1.2227296829223633,10
+als,5,3203,Dead Calm (1989),1.1881400346755981,11
+als,5,3298,Boiler Room (2000),1.1810252666473389,12
+als,5,233,Exotica (1994),1.1638133525848389,13
+als,5,1223,"Grand Day Out, A (1992)",1.159724473953247,14
+als,5,1050,Looking for Richard (1996),1.1534993648529053,15
+als,5,125,Flirting With Disaster (1996),1.1435496807098389,16
+als,5,319,Shallow Grave (1994),1.1356480121612549,17
+als,5,2336,Elizabeth (1998),1.1294889450073242,18
+als,5,1120,"People vs. Larry Flynt, The (1996)",1.1248507499694824,19
+als,5,2501,October Sky (1999),1.1237366199493408,20
+als,6,2423,Christmas Vacation (1989),1.377648115158081,1
+als,6,3668,Romeo and Juliet (1968),1.3532211780548096,2
+als,6,497,Much Ado About Nothing (1993),1.3104225397109985,3
+als,6,524,Rudy (1993),1.2012810707092285,4
+als,6,2409,Rocky II (1979),1.1925206184387207,5
+als,6,1914,Smoke Signals (1998),1.1240136623382568,6
+als,6,3479,Ladyhawke (1985),1.122738003730774,7
+als,6,953,It's a Wonderful Life (1946),1.089084267616272,8
+als,6,3259,Far and Away (1992),1.0857206583023071,9
+als,6,3448,"Good Morning, Vietnam (1987)",1.0761749744415283,10
+als,6,1416,Evita (1996),1.0642802715301514,11
+als,6,1954,Rocky (1976),1.060322880744934,12
+als,6,1721,Titanic (1997),1.0573668479919434,13
+als,6,2629,"Love Letter, The (1999)",1.056910514831543,14
+als,6,915,Sabrina (1954),1.0507909059524536,15
+als,6,1961,Rain Man (1988),1.0493260622024536,16
+als,6,671,Mystery Science Theater 3000: The Movie (1996),1.0456459522247314,17
+als,6,587,Ghost (1990),1.0454515218734741,18
+als,6,919,"Wizard of Oz, The (1939)",1.0450129508972168,19
+als,6,920,Gone with the Wind (1939),1.043697476387024,20
+als,7,3082,"World Is Not Enough, The (1999)",1.0814508199691772,1
+als,7,1210,Star Wars: Episode VI - Return of the Jedi (1983),1.0028784275054932,2
+als,7,780,Independence Day (ID4) (1996),1.0018259286880493,3
+als,7,1097,E.T. the Extra-Terrestrial (1982),1.0003399848937988,4
+als,7,260,Star Wars: Episode IV - A New Hope (1977),0.9991105794906616,5
+als,7,2959,Fight Club (1999),0.9962944984436035,6
+als,7,2762,"Sixth Sense, The (1999)",0.9953930377960205,7
+als,7,593,"Silence of the Lambs, The (1991)",0.995368480682373,8
+als,7,356,Forrest Gump (1994),0.991136908531189,9
+als,7,2628,Star Wars: Episode I - The Phantom Menace (1999),0.9907048344612122,10
+als,7,1573,Face/Off (1997),0.988625705242157,11
+als,7,1198,Raiders of the Lost Ark (1981),0.9867032766342163,12
+als,7,1036,Die Hard (1988),0.9853273630142212,13
+als,7,527,Schindler's List (1993),0.9809560775756836,14
+als,7,2858,American Beauty (1999),0.9807762503623962,15
+als,7,1961,Rain Man (1988),0.9778077602386475,16
+als,7,1193,One Flew Over the Cuckoo's Nest (1975),0.9772855043411255,17
+als,7,1617,L.A. Confidential (1997),0.9765692949295044,18
+als,7,1127,"Abyss, The (1989)",0.9754607081413269,19
+als,7,1240,"Terminator, The (1984)",0.9749826788902283,20
+als,8,2433,"Civil Action, A (1998)",1.258033037185669,1
+als,8,1459,Absolute Power (1997),1.250748634338379,2
+als,8,1694,"Apostle, The (1997)",1.2280263900756836,3
+als,8,534,Shadowlands (1993),1.2051029205322266,4
+als,8,490,Malice (1993),1.1678481101989746,5
+als,8,1672,"Rainmaker, The (1997)",1.153386116027832,6
+als,8,2542,"Lock, Stock & Two Smoking Barrels (1998)",1.1310023069381714,7
+als,8,481,Kalifornia (1993),1.1189918518066406,8
+als,8,3555,U-571 (2000),1.1136224269866943,9
+als,8,1271,Fried Green Tomatoes (1991),1.1033172607421875,10
+als,8,3174,Man on the Moon (1999),1.0951414108276367,11
+als,8,866,Bound (1996),1.0930345058441162,12
+als,8,1625,"Game, The (1997)",1.0929226875305176,13
+als,8,144,"Brothers McMullen, The (1995)",1.0900607109069824,14
+als,8,1729,Jackie Brown (1997),1.0898401737213135,15
+als,8,3271,Of Mice and Men (1992),1.0887056589126587,16
+als,8,1183,"English Patient, The (1996)",1.086169719696045,17
+als,8,3100,"River Runs Through It, A (1992)",1.082800030708313,18
+als,8,475,In the Name of the Father (1993),1.0795619487762451,19
+als,8,2340,Meet Joe Black (1998),1.0780367851257324,20
+als,9,2501,October Sky (1999),1.0767310857772827,1
+als,9,524,Rudy (1993),1.070671796798706,2
+als,9,2908,Boys Don't Cry (1999),1.0695449113845825,3
+als,9,246,Hoop Dreams (1994),1.038265347480774,4
+als,9,1673,Boogie Nights (1997),1.03261399269104,5
+als,9,3624,Shanghai Noon (2000),1.028437852859497,6
+als,9,2268,"Few Good Men, A (1992)",1.028262734413147,7
+als,9,1094,"Crying Game, The (1992)",1.0183056592941284,8
+als,9,1193,One Flew Over the Cuckoo's Nest (1975),1.017594814300537,9
+als,9,2396,Shakespeare in Love (1998),1.0143381357192993,10
+als,9,3578,Gladiator (2000),1.0136687755584717,11
+als,9,34,Babe (1995),1.0132806301116943,12
+als,9,2997,Being John Malkovich (1999),1.012455701828003,13
+als,9,1517,Austin Powers: International Man of Mystery (1997),1.0102121829986572,14
+als,9,296,Pulp Fiction (1994),1.0045297145843506,15
+als,9,595,Beauty and the Beast (1991),1.0025806427001953,16
+als,9,1249,Nikita (La Femme Nikita) (1990),1.002471685409546,17
+als,9,588,Aladdin (1992),1.0008807182312012,18
+als,9,3481,High Fidelity (2000),0.9962483644485474,19
+als,9,1097,E.T. the Extra-Terrestrial (1982),0.9931556582450867,20
+als,10,934,Father of the Bride (1950),1.361581802368164,1
+als,10,1027,Robin Hood: Prince of Thieves (1991),1.2276668548583984,2
+als,10,1367,101 Dalmatians (1996),1.2149252891540527,3
+als,10,2694,Big Daddy (1999),1.1980414390563965,4
+als,10,3028,"Taming of the Shrew, The (1967)",1.1958658695220947,5
+als,10,262,"Little Princess, A (1995)",1.192668080329895,6
+als,10,3548,Auntie Mame (1958),1.1909101009368896,7
+als,10,3061,Holiday Inn (1942),1.188472867012024,8
+als,10,2088,Popeye (1980),1.161088466644287,9
+als,10,1873,"Misérables, Les (1998)",1.157212257385254,10
+als,10,2398,Miracle on 34th Street (1947),1.1564574241638184,11
+als,10,236,French Kiss (1995),1.1546461582183838,12
+als,10,3156,Bicentennial Man (1999),1.1522141695022583,13
+als,10,2253,Toys (1992),1.1455610990524292,14
+als,10,2297,What Dreams May Come (1998),1.142590880393982,15
+als,10,1951,Oliver! (1968),1.142500638961792,16
+als,10,1713,Mouse Hunt (1997),1.141295075416565,17
+als,10,1848,"Borrowers, The (1997)",1.1401290893554688,18
+als,10,2247,Married to the Mob (1988),1.1390292644500732,19
+als,10,2565,"King and I, The (1956)",1.1376655101776123,20
+weighted_fusion,1,1196,Star Wars: Episode V - The Empire Strikes Back (1980),0.7780721323756807,1
+weighted_fusion,1,1198,Raiders of the Lost Ark (1981),0.7046513380478314,2
+weighted_fusion,1,318,"Shawshank Redemption, The (1994)",0.691319824077665,3
+weighted_fusion,1,593,"Silence of the Lambs, The (1991)",0.6463105917611215,4
+weighted_fusion,1,1,Toy Story (1995),0.6186206208368604,5
+weighted_fusion,1,1210,Star Wars: Episode VI - Return of the Jedi (1983),0.5531286812705387,6
+weighted_fusion,1,2858,American Beauty (1999),0.5240226576811332,7
+weighted_fusion,1,858,"Godfather, The (1972)",0.4727494071669742,8
+weighted_fusion,1,1259,Stand by Me (1986),0.45584966904259894,9
+weighted_fusion,1,1225,Amadeus (1984),0.43973573617948275,10
+weighted_fusion,1,2396,Shakespeare in Love (1998),0.42884990349076074,11
+weighted_fusion,1,110,Braveheart (1995),0.4127498688547012,12
+weighted_fusion,1,296,Pulp Fiction (1994),0.4108076206028802,13
+weighted_fusion,1,2716,Ghostbusters (1984),0.39016877707767017,14
+weighted_fusion,1,2081,"Little Mermaid, The (1989)",0.3901180634438521,15
+weighted_fusion,1,457,"Fugitive, The (1993)",0.3824672696078615,16
+weighted_fusion,1,1307,When Harry Met Sally... (1989),0.37857478988171456,17
+weighted_fusion,1,1265,Groundhog Day (1993),0.3694210671876252,18
+weighted_fusion,1,1704,Good Will Hunting (1997),0.3648136255526551,19
+weighted_fusion,1,1617,L.A. Confidential (1997),0.36108779848698747,20
+weighted_fusion,2,260,Star Wars: Episode IV - A New Hope (1977),0.6629980226472558,1
+weighted_fusion,2,527,Schindler's List (1993),0.6467228008541159,2
+weighted_fusion,2,608,Fargo (1996),0.4975394362151214,3
+weighted_fusion,2,858,"Godfather, The (1972)",0.4626648336386306,4
+weighted_fusion,2,2762,"Sixth Sense, The (1999)",0.4439902979479628,5
+weighted_fusion,2,1704,Good Will Hunting (1997),0.4288563783241236,6
+weighted_fusion,2,1036,Die Hard (1988),0.423035862991009,7
+weighted_fusion,2,1240,"Terminator, The (1984)",0.4153043140235907,8
+weighted_fusion,2,1617,L.A. Confidential (1997),0.406596479427354,9
+weighted_fusion,2,296,Pulp Fiction (1994),0.40229208125846516,10
+weighted_fusion,2,1270,Back to the Future (1985),0.371530180760131,11
+weighted_fusion,2,1097,E.T. the Extra-Terrestrial (1982),0.35932213163252047,12
+weighted_fusion,2,150,Apollo 13 (1995),0.3431037040736406,13
+weighted_fusion,2,1197,"Princess Bride, The (1987)",0.3381363188275424,14
+weighted_fusion,2,1291,Indiana Jones and the Last Crusade (1989),0.3328380324964025,15
+weighted_fusion,2,50,"Usual Suspects, The (1995)",0.32390902100953745,16
+weighted_fusion,2,2000,Lethal Weapon (1987),0.32055860963154237,17
+weighted_fusion,2,1580,Men in Black (1997),0.31683560908010705,18
+weighted_fusion,2,342,Muriel's Wedding (1994),0.3,19
+weighted_fusion,2,1,Toy Story (1995),0.2989591236549294,20
+weighted_fusion,3,1270,Back to the Future (1985),0.6500050867231003,1
+weighted_fusion,3,2028,Saving Private Ryan (1998),0.6388262288017641,2
+weighted_fusion,3,592,Batman (1989),0.5927529689294005,3
+weighted_fusion,3,1036,Die Hard (1988),0.5897749026834698,4
+weighted_fusion,3,2571,"Matrix, The (1999)",0.5702110697701837,5
+weighted_fusion,3,589,Terminator 2: Judgment Day (1991),0.5664209633022701,6
+weighted_fusion,3,110,Braveheart (1995),0.555233338729422,7
+weighted_fusion,3,1240,"Terminator, The (1984)",0.5464742509440694,8
+weighted_fusion,3,1214,Alien (1979),0.5300077668105649,9
+weighted_fusion,3,2000,Lethal Weapon (1987),0.5274464850756253,10
+weighted_fusion,3,858,"Godfather, The (1972)",0.5124634487012764,11
+weighted_fusion,3,1259,Stand by Me (1986),0.5109880526032592,12
+weighted_fusion,3,457,"Fugitive, The (1993)",0.4896044548901793,13
+weighted_fusion,3,1610,"Hunt for Red October, The (1990)",0.4428020319809398,14
+weighted_fusion,3,2716,Ghostbusters (1984),0.4239063813624752,15
+weighted_fusion,3,2916,Total Recall (1990),0.42155548565181317,16
+weighted_fusion,3,1200,Aliens (1986),0.41701618081558883,17
+weighted_fusion,3,1097,E.T. the Extra-Terrestrial (1982),0.3889788329874892,18
+weighted_fusion,3,2628,Star Wars: Episode I - The Phantom Menace (1999),0.3862136447757839,19
+weighted_fusion,3,1,Toy Story (1995),0.3698146627592209,20
+weighted_fusion,4,858,"Godfather, The (1972)",0.8937319940383361,1
+weighted_fusion,4,589,Terminator 2: Judgment Day (1991),0.7834748875850538,2
+weighted_fusion,4,2571,"Matrix, The (1999)",0.7782395131056974,3
+weighted_fusion,4,1200,Aliens (1986),0.7217283856152992,4
+weighted_fusion,4,1197,"Princess Bride, The (1987)",0.6873533975011461,5
+weighted_fusion,4,1036,Die Hard (1988),0.6777504489879655,6
+weighted_fusion,4,1221,"Godfather: Part II, The (1974)",0.6631082863792278,7
+weighted_fusion,4,457,"Fugitive, The (1993)",0.6440471303245148,8
+weighted_fusion,4,110,Braveheart (1995),0.6388391254855912,9
+weighted_fusion,4,1291,Indiana Jones and the Last Crusade (1989),0.5842420952433748,10
+weighted_fusion,4,593,"Silence of the Lambs, The (1991)",0.5780860622009476,11
+weighted_fusion,4,1270,Back to the Future (1985),0.5260665517189567,12
+weighted_fusion,4,1304,Butch Cassidy and the Sundance Kid (1969),0.4936933776043927,13
+weighted_fusion,4,541,Blade Runner (1982),0.45246626461402983,14
+weighted_fusion,4,1222,Full Metal Jacket (1987),0.42557955810282033,15
+weighted_fusion,4,2000,Lethal Weapon (1987),0.4255283725727315,16
+weighted_fusion,4,1610,"Hunt for Red October, The (1990)",0.4252852674898534,17
+weighted_fusion,4,527,Schindler's List (1993),0.40680216789777746,18
+weighted_fusion,4,2858,American Beauty (1999),0.4030072472613879,19
+weighted_fusion,4,608,Fargo (1996),0.40072789637290673,20
+weighted_fusion,5,1265,Groundhog Day (1993),0.6161374573814119,1
+weighted_fusion,5,527,Schindler's List (1993),0.6058630280082045,2
+weighted_fusion,5,778,Trainspotting (1996),0.5513768463143341,3
+weighted_fusion,5,1196,Star Wars: Episode V - The Empire Strikes Back (1980),0.535988157415322,4
+weighted_fusion,5,1358,Sling Blade (1996),0.5081541953739187,5
+weighted_fusion,5,2396,Shakespeare in Love (1998),0.4814988096695113,6
+weighted_fusion,5,235,Ed Wood (1994),0.4745654678351071,7
+weighted_fusion,5,858,"Godfather, The (1972)",0.46109402784881026,8
+weighted_fusion,5,1673,Boogie Nights (1997),0.4608737544294712,9
+weighted_fusion,5,1060,Swingers (1996),0.45333521251197884,10
+weighted_fusion,5,223,Clerks (1994),0.44054686105990254,11
+weighted_fusion,5,1,Toy Story (1995),0.43417536929204636,12
+weighted_fusion,5,1197,"Princess Bride, The (1987)",0.42826063180529517,13
+weighted_fusion,5,589,Terminator 2: Judgment Day (1991),0.39948223427439983,14
+weighted_fusion,5,260,Star Wars: Episode IV - A New Hope (1977),0.37460220614141715,15
+weighted_fusion,5,1198,Raiders of the Lost Ark (1981),0.3607795583990232,16
+weighted_fusion,5,3160,Magnolia (1999),0.3345150696117572,17
+weighted_fusion,5,1193,One Flew Over the Cuckoo's Nest (1975),0.3256482606128736,18
+weighted_fusion,5,457,"Fugitive, The (1993)",0.31501709052644455,19
+weighted_fusion,5,1094,"Crying Game, The (1992)",0.31101521882949423,20
+weighted_fusion,6,919,"Wizard of Oz, The (1939)",0.6752146677190394,1
+weighted_fusion,6,1307,When Harry Met Sally... (1989),0.6060534819636693,2
+weighted_fusion,6,1197,"Princess Bride, The (1987)",0.5745765828960556,3
+weighted_fusion,6,2080,Lady and the Tramp (1955),0.5014408647923584,4
+weighted_fusion,6,260,Star Wars: Episode IV - A New Hope (1977),0.4878468613479712,5
+weighted_fusion,6,1198,Raiders of the Lost Ark (1981),0.48597159538486306,6
+weighted_fusion,6,356,Forrest Gump (1994),0.48035304547780955,7
+weighted_fusion,6,1022,Cinderella (1950),0.47474364915732237,8
+weighted_fusion,6,1270,Back to the Future (1985),0.46934100765327225,9
+weighted_fusion,6,1196,Star Wars: Episode V - The Empire Strikes Back (1980),0.4514156898983211,10
+weighted_fusion,6,1097,E.T. the Extra-Terrestrial (1982),0.43643492686495783,11
+weighted_fusion,6,899,Singin' in the Rain (1952),0.3837823184506435,12
+weighted_fusion,6,2096,Sleeping Beauty (1959),0.3748610112592747,13
+weighted_fusion,6,1265,Groundhog Day (1993),0.37092039485588335,14
+weighted_fusion,6,3668,Romeo and Juliet (1968),0.30804491626934516,15
+weighted_fusion,6,594,Snow White and the Seven Dwarfs (1937),0.30416912428587095,16
+weighted_fusion,6,318,"Shawshank Redemption, The (1994)",0.30284194183303376,17
+weighted_fusion,6,2423,Christmas Vacation (1989),0.3,18
+weighted_fusion,6,1029,Dumbo (1941),0.27943703760129524,19
+weighted_fusion,6,1282,Fantasia (1940),0.27667727745817894,20
+weighted_fusion,7,260,Star Wars: Episode IV - A New Hope (1977),0.827802922055465,1
+weighted_fusion,7,1210,Star Wars: Episode VI - Return of the Jedi (1983),0.7845604912274288,2
+weighted_fusion,7,1198,Raiders of the Lost Ark (1981),0.7540704563646449,3
+weighted_fusion,7,1240,"Terminator, The (1984)",0.6612417860281096,4
+weighted_fusion,7,1036,Die Hard (1988),0.6514255450261308,5
+weighted_fusion,7,593,"Silence of the Lambs, The (1991)",0.618872627037208,6
+weighted_fusion,7,780,Independence Day (ID4) (1996),0.5508676924628906,7
+weighted_fusion,7,1214,Alien (1979),0.54531932340892,8
+weighted_fusion,7,1200,Aliens (1986),0.5304049705547347,9
+weighted_fusion,7,1197,"Princess Bride, The (1987)",0.5234748238791564,10
+weighted_fusion,7,3256,Patriot Games (1992),0.5220763351586849,11
+weighted_fusion,7,2000,Lethal Weapon (1987),0.5100829542644845,12
+weighted_fusion,7,1291,Indiana Jones and the Last Crusade (1989),0.5006765455735951,13
+weighted_fusion,7,858,"Godfather, The (1972)",0.4943639152485611,14
+weighted_fusion,7,2762,"Sixth Sense, The (1999)",0.47583353212590707,15
+weighted_fusion,7,1573,Face/Off (1997),0.4575423197535192,16
+weighted_fusion,7,2353,Enemy of the State (1998),0.4488685833054234,17
+weighted_fusion,7,380,True Lies (1994),0.44072120122215636,18
+weighted_fusion,7,2858,American Beauty (1999),0.4204036978987745,19
+weighted_fusion,7,1387,Jaws (1975),0.4185175315222336,20
+weighted_fusion,8,593,"Silence of the Lambs, The (1991)",0.701081067215224,1
+weighted_fusion,8,318,"Shawshank Redemption, The (1994)",0.6512272017220594,2
+weighted_fusion,8,1617,L.A. Confidential (1997),0.5203831161649544,3
+weighted_fusion,8,457,"Fugitive, The (1993)",0.4947232126955912,4
+weighted_fusion,8,50,"Usual Suspects, The (1995)",0.44195373564493323,5
+weighted_fusion,8,2762,"Sixth Sense, The (1999)",0.4357085994884554,6
+weighted_fusion,8,1196,Star Wars: Episode V - The Empire Strikes Back (1980),0.3916290772021332,7
+weighted_fusion,8,1358,Sling Blade (1996),0.3665073680245873,8
+weighted_fusion,8,1610,"Hunt for Red October, The (1990)",0.36574260165699896,9
+weighted_fusion,8,1198,Raiders of the Lost Ark (1981),0.36411643469876726,10
+weighted_fusion,8,356,Forrest Gump (1994),0.3044810782004324,11
+weighted_fusion,8,2997,Being John Malkovich (1999),0.3030272897062566,12
+weighted_fusion,8,2433,"Civil Action, A (1998)",0.3,13
+weighted_fusion,8,260,Star Wars: Episode IV - A New Hope (1977),0.29875475853485384,14
+weighted_fusion,8,1459,Absolute Power (1997),0.292136181274753,15
+weighted_fusion,8,1784,As Good As It Gets (1997),0.2799443789805703,16
+weighted_fusion,8,1694,"Apostle, The (1997)",0.2676065645500143,17
+weighted_fusion,8,1,Toy Story (1995),0.25738170584697073,18
+weighted_fusion,8,778,Trainspotting (1996),0.24386049601250748,19
+weighted_fusion,8,534,Shadowlands (1993),0.24285971668580952,20
+weighted_fusion,9,296,Pulp Fiction (1994),0.8352494788983172,1
+weighted_fusion,9,2997,Being John Malkovich (1999),0.683651035185121,2
+weighted_fusion,9,110,Braveheart (1995),0.615602367592021,3
+weighted_fusion,9,2396,Shakespeare in Love (1998),0.6054595877789581,4
+weighted_fusion,9,1196,Star Wars: Episode V - The Empire Strikes Back (1980),0.5927300883873999,5
+weighted_fusion,9,1198,Raiders of the Lost Ark (1981),0.5585597051669235,6
+weighted_fusion,9,260,Star Wars: Episode IV - A New Hope (1977),0.5311476759367942,7
+weighted_fusion,9,356,Forrest Gump (1994),0.5226383378869901,8
+weighted_fusion,9,589,Terminator 2: Judgment Day (1991),0.5185586825959428,9
+weighted_fusion,9,1197,"Princess Bride, The (1987)",0.4946100643823388,10
+weighted_fusion,9,858,"Godfather, The (1972)",0.42663719197031014,11
+weighted_fusion,9,1270,Back to the Future (1985),0.4199513761855247,12
+weighted_fusion,9,34,Babe (1995),0.41329219707209053,13
+weighted_fusion,9,32,Twelve Monkeys (1995),0.3953209716162342,14
+weighted_fusion,9,1193,One Flew Over the Cuckoo's Nest (1975),0.3882170476404597,15
+weighted_fusion,9,1673,Boogie Nights (1997),0.37107731072392874,16
+weighted_fusion,9,3578,Gladiator (2000),0.366667891025916,17
+weighted_fusion,9,2268,"Few Good Men, A (1992)",0.3592239346887721,18
+weighted_fusion,9,2501,October Sky (1999),0.35413818231802713,19
+weighted_fusion,9,480,Jurassic Park (1993),0.33792726429282127,20
+weighted_fusion,10,1196,Star Wars: Episode V - The Empire Strikes Back (1980),0.6954824316787507,1
+weighted_fusion,10,260,Star Wars: Episode IV - A New Hope (1977),0.6319041629574642,2
+weighted_fusion,10,2571,"Matrix, The (1999)",0.4856370792872722,3
+weighted_fusion,10,1097,E.T. the Extra-Terrestrial (1982),0.4479778692158419,4
+weighted_fusion,10,318,"Shawshank Redemption, The (1994)",0.3880137433340004,5
+weighted_fusion,10,2797,Big (1988),0.3816661705565715,6
+weighted_fusion,10,593,"Silence of the Lambs, The (1991)",0.35413428003422526,7
+weighted_fusion,10,457,"Fugitive, The (1993)",0.3468459586503603,8
+weighted_fusion,10,1136,Monty Python and the Holy Grail (1974),0.3363831017487776,9
+weighted_fusion,10,2028,Saving Private Ryan (1998),0.33093221061546596,10
+weighted_fusion,10,1240,"Terminator, The (1984)",0.3256493849930627,11
+weighted_fusion,10,527,Schindler's List (1993),0.3089377718860612,12
+weighted_fusion,10,1610,"Hunt for Red October, The (1990)",0.3051453190183583,13
+weighted_fusion,10,934,Father of the Bride (1950),0.3,14
+weighted_fusion,10,1036,Die Hard (1988),0.2981782921959136,15
+weighted_fusion,10,608,Fargo (1996),0.2702236081816081,16
+weighted_fusion,10,1200,Aliens (1986),0.2580667820671184,17
+weighted_fusion,10,1259,Stand by Me (1986),0.25517180158539904,18
+weighted_fusion,10,1374,Star Trek: The Wrath of Khan (1982),0.25131607747470797,19
+weighted_fusion,10,2406,Romancing the Stone (1984),0.24267171096661938,20
+rrf_fusion,1,1196,Star Wars: Episode V - The Empire Strikes Back (1980),0.06130973498718112,1
+rrf_fusion,1,1198,Raiders of the Lost Ark (1981),0.059386953581514565,2
+rrf_fusion,1,318,"Shawshank Redemption, The (1994)",0.05835667600373483,3
+rrf_fusion,1,1210,Star Wars: Episode VI - Return of the Jedi (1983),0.05780119423955041,4
+rrf_fusion,1,593,"Silence of the Lambs, The (1991)",0.05718427835051546,5
+rrf_fusion,1,2858,American Beauty (1999),0.057134938342222545,6
+rrf_fusion,1,1,Toy Story (1995),0.05638235323427705,7
+rrf_fusion,1,858,"Godfather, The (1972)",0.056017470716696445,8
+rrf_fusion,1,2396,Shakespeare in Love (1998),0.052646348394430234,9
+rrf_fusion,1,110,Braveheart (1995),0.05228928803490207,10
+rrf_fusion,1,1259,Stand by Me (1986),0.051764412058529705,11
+rrf_fusion,1,2716,Ghostbusters (1984),0.04989568175222184,12
+rrf_fusion,1,296,Pulp Fiction (1994),0.04878837596639073,13
+rrf_fusion,1,1225,Amadeus (1984),0.048256007258300836,14
+rrf_fusion,1,1617,L.A. Confidential (1997),0.04810915082299486,15
+rrf_fusion,1,457,"Fugitive, The (1993)",0.048088538879119194,16
+rrf_fusion,1,1265,Groundhog Day (1993),0.047895622895622894,17
+rrf_fusion,1,1307,When Harry Met Sally... (1989),0.046721349140703985,18
+rrf_fusion,1,1704,Good Will Hunting (1997),0.04661032662958208,19
+rrf_fusion,1,356,Forrest Gump (1994),0.04644674325426373,20
+rrf_fusion,2,260,Star Wars: Episode IV - A New Hope (1977),0.04891591750396616,1
+rrf_fusion,2,527,Schindler's List (1993),0.048651507139079855,2
+rrf_fusion,2,1704,Good Will Hunting (1997),0.04701292859187596,3
+rrf_fusion,2,608,Fargo (1996),0.046451914098972924,4
+rrf_fusion,2,858,"Godfather, The (1972)",0.045535714285714284,5
+rrf_fusion,2,1291,Indiana Jones and the Last Crusade (1989),0.04518208588630808,6
+rrf_fusion,2,2762,"Sixth Sense, The (1999)",0.04423476067311684,7
+rrf_fusion,2,1617,L.A. Confidential (1997),0.043715762529523056,8
+rrf_fusion,2,150,Apollo 13 (1995),0.04345629511967389,9
+rrf_fusion,2,1240,"Terminator, The (1984)",0.0433205292360222,10
+rrf_fusion,2,296,Pulp Fiction (1994),0.04295074295074295,11
+rrf_fusion,2,1961,Rain Man (1988),0.041989482899232475,12
+rrf_fusion,2,1036,Die Hard (1988),0.0417821309125657,13
+rrf_fusion,2,1270,Back to the Future (1985),0.04153601739203144,14
+rrf_fusion,2,1097,E.T. the Extra-Terrestrial (1982),0.0409571225360699,15
+rrf_fusion,2,1197,"Princess Bride, The (1987)",0.04091307066916823,16
+rrf_fusion,2,50,"Usual Suspects, The (1995)",0.03967703769434122,17
+rrf_fusion,2,1387,Jaws (1975),0.03897087039944183,18
+rrf_fusion,2,377,Speed (1994),0.03895520181009986,19
+rrf_fusion,2,1307,When Harry Met Sally... (1989),0.038768100300712344,20
+rrf_fusion,3,2028,Saving Private Ryan (1998),0.05671360113324099,1
+rrf_fusion,3,2571,"Matrix, The (1999)",0.05540253653156879,2
+rrf_fusion,3,589,Terminator 2: Judgment Day (1991),0.05528127917833799,3
+rrf_fusion,3,1240,"Terminator, The (1984)",0.05474903950513707,4
+rrf_fusion,3,1270,Back to the Future (1985),0.05410026241679467,5
+rrf_fusion,3,1036,Die Hard (1988),0.053461637977328426,6
+rrf_fusion,3,110,Braveheart (1995),0.05338415311939321,7
+rrf_fusion,3,858,"Godfather, The (1972)",0.05218295293210433,8
+rrf_fusion,3,1214,Alien (1979),0.052128964685745995,9
+rrf_fusion,3,1259,Stand by Me (1986),0.050803463399879005,10
+rrf_fusion,3,1200,Aliens (1986),0.0499313756599597,11
+rrf_fusion,3,457,"Fugitive, The (1993)",0.04966591634374288,12
+rrf_fusion,3,1097,E.T. the Extra-Terrestrial (1982),0.04942293373045421,13
+rrf_fusion,3,2000,Lethal Weapon (1987),0.04891693071137807,14
+rrf_fusion,3,1610,"Hunt for Red October, The (1990)",0.048459231463516904,15
+rrf_fusion,3,2916,Total Recall (1990),0.04741837984593487,16
+rrf_fusion,3,919,"Wizard of Oz, The (1939)",0.046753422016579914,17
+rrf_fusion,3,1221,"Godfather: Part II, The (1974)",0.04628623698283141,18
+rrf_fusion,3,2716,Ghostbusters (1984),0.04620203892493049,19
+rrf_fusion,3,592,Batman (1989),0.046176046176046176,20
+rrf_fusion,4,858,"Godfather, The (1972)",0.06259734084890786,1
+rrf_fusion,4,589,Terminator 2: Judgment Day (1991),0.05967524090216472,2
+rrf_fusion,4,2571,"Matrix, The (1999)",0.059502970980840446,3
+rrf_fusion,4,1197,"Princess Bride, The (1987)",0.05685537372843874,4
+rrf_fusion,4,593,"Silence of the Lambs, The (1991)",0.056351947480979735,5
+rrf_fusion,4,1221,"Godfather: Part II, The (1974)",0.0555897830268015,6
+rrf_fusion,4,1200,Aliens (1986),0.05440284701166556,7
+rrf_fusion,4,110,Braveheart (1995),0.05438233264320221,8
+rrf_fusion,4,1270,Back to the Future (1985),0.05212831998944038,9
+rrf_fusion,4,457,"Fugitive, The (1993)",0.05102613344748705,10
+rrf_fusion,4,1036,Die Hard (1988),0.050978349977098415,11
+rrf_fusion,4,2858,American Beauty (1999),0.049709169758902674,12
+rrf_fusion,4,527,Schindler's List (1993),0.049607949805969616,13
+rrf_fusion,4,1304,Butch Cassidy and the Sundance Kid (1969),0.048996662468775584,14
+rrf_fusion,4,1291,Indiana Jones and the Last Crusade (1989),0.04873534661565947,15
+rrf_fusion,4,541,Blade Runner (1982),0.047441193804029745,16
+rrf_fusion,4,318,"Shawshank Redemption, The (1994)",0.047373449402629345,17
+rrf_fusion,4,2762,"Sixth Sense, The (1999)",0.045271183021593185,18
+rrf_fusion,4,1610,"Hunt for Red October, The (1990)",0.0452485380116959,19
+rrf_fusion,4,608,Fargo (1996),0.04485829728221325,20
+rrf_fusion,5,527,Schindler's List (1993),0.054948523698523696,1
+rrf_fusion,5,1265,Groundhog Day (1993),0.05260776022615418,2
+rrf_fusion,5,858,"Godfather, The (1972)",0.050731136881268575,3
+rrf_fusion,5,2396,Shakespeare in Love (1998),0.05003189298963947,4
+rrf_fusion,5,1,Toy Story (1995),0.049128075200575785,5
+rrf_fusion,5,1196,Star Wars: Episode V - The Empire Strikes Back (1980),0.04912106140763143,6
+rrf_fusion,5,589,Terminator 2: Judgment Day (1991),0.047729980376047004,7
+rrf_fusion,5,1197,"Princess Bride, The (1987)",0.047595520421607376,8
+rrf_fusion,5,223,Clerks (1994),0.04607317413769027,9
+rrf_fusion,5,1358,Sling Blade (1996),0.04544062444460801,10
+rrf_fusion,5,1193,One Flew Over the Cuckoo's Nest (1975),0.04511768082663605,11
+rrf_fusion,5,1198,Raiders of the Lost Ark (1981),0.04500151867942636,12
+rrf_fusion,5,778,Trainspotting (1996),0.0421386905086409,13
+rrf_fusion,5,3160,Magnolia (1999),0.042089960815998896,14
+rrf_fusion,5,1221,"Godfather: Part II, The (1974)",0.04207565078308528,15
+rrf_fusion,5,110,Braveheart (1995),0.0418441652141156,16
+rrf_fusion,5,1094,"Crying Game, The (1992)",0.039441609977324266,17
+rrf_fusion,5,1060,Swingers (1996),0.03937741950763692,18
+rrf_fusion,5,1673,Boogie Nights (1997),0.038577260665441926,19
+rrf_fusion,5,1230,Annie Hall (1977),0.0384618446702612,20
+rrf_fusion,6,919,"Wizard of Oz, The (1939)",0.055076942645848316,1
+rrf_fusion,6,1197,"Princess Bride, The (1987)",0.05362445383890109,2
+rrf_fusion,6,260,Star Wars: Episode IV - A New Hope (1977),0.05328155451106271,3
+rrf_fusion,6,356,Forrest Gump (1994),0.05307595407967757,4
+rrf_fusion,6,1198,Raiders of the Lost Ark (1981),0.05230496453900709,5
+rrf_fusion,6,1270,Back to the Future (1985),0.050414673046251995,6
+rrf_fusion,6,1196,Star Wars: Episode V - The Empire Strikes Back (1980),0.0492886534897213,7
+rrf_fusion,6,1307,When Harry Met Sally... (1989),0.04927136148961253,8
+rrf_fusion,6,1097,E.T. the Extra-Terrestrial (1982),0.049156456760869924,9
+rrf_fusion,6,1265,Groundhog Day (1993),0.04873973727422003,10
+rrf_fusion,6,318,"Shawshank Redemption, The (1994)",0.04573677956030898,11
+rrf_fusion,6,480,Jurassic Park (1993),0.04460015409700944,12
+rrf_fusion,6,527,Schindler's List (1993),0.04317745081086864,13
+rrf_fusion,6,2571,"Matrix, The (1999)",0.043176383635494114,14
+rrf_fusion,6,2355,"Bug's Life, A (1998)",0.04309565480407486,15
+rrf_fusion,6,593,"Silence of the Lambs, The (1991)",0.04258864736236999,16
+rrf_fusion,6,2028,Saving Private Ryan (1998),0.04210718858606183,17
+rrf_fusion,6,3114,Toy Story 2 (1999),0.04161305597529233,18
+rrf_fusion,6,110,Braveheart (1995),0.04137151952685933,19
+rrf_fusion,6,2762,"Sixth Sense, The (1999)",0.03962025489954201,20
+rrf_fusion,7,260,Star Wars: Episode IV - A New Hope (1977),0.06351569577376029,1
+rrf_fusion,7,1210,Star Wars: Episode VI - Return of the Jedi (1983),0.06305860541714588,2
+rrf_fusion,7,1198,Raiders of the Lost Ark (1981),0.06153996276947097,3
+rrf_fusion,7,593,"Silence of the Lambs, The (1991)",0.05732363597612959,4
+rrf_fusion,7,1240,"Terminator, The (1984)",0.05536740177909563,5
+rrf_fusion,7,1197,"Princess Bride, The (1987)",0.05384353694855978,6
+rrf_fusion,7,1036,Die Hard (1988),0.053355455460543384,7
+rrf_fusion,7,2762,"Sixth Sense, The (1999)",0.053137787153326066,8
+rrf_fusion,7,858,"Godfather, The (1972)",0.052146446099392105,9
+rrf_fusion,7,780,Independence Day (ID4) (1996),0.05143748180530022,10
+rrf_fusion,7,1214,Alien (1979),0.05024452497856753,11
+rrf_fusion,7,2858,American Beauty (1999),0.04979903609277552,12
+rrf_fusion,7,527,Schindler's List (1993),0.04936277751811732,13
+rrf_fusion,7,318,"Shawshank Redemption, The (1994)",0.04892097886987663,14
+rrf_fusion,7,1617,L.A. Confidential (1997),0.04871517371517371,15
+rrf_fusion,7,1200,Aliens (1986),0.04851668018514259,16
+rrf_fusion,7,356,Forrest Gump (1994),0.0480745023948106,17
+rrf_fusion,7,2000,Lethal Weapon (1987),0.04709311279391033,18
+rrf_fusion,7,1387,Jaws (1975),0.046940004547437755,19
+rrf_fusion,7,1291,Indiana Jones and the Last Crusade (1989),0.04659420906029287,20
+rrf_fusion,8,593,"Silence of the Lambs, The (1991)",0.05676816453618776,1
+rrf_fusion,8,318,"Shawshank Redemption, The (1994)",0.055206360338623424,2
+rrf_fusion,8,1617,L.A. Confidential (1997),0.053848246287762414,3
+rrf_fusion,8,2762,"Sixth Sense, The (1999)",0.05303785612858394,4
+rrf_fusion,8,457,"Fugitive, The (1993)",0.0524215367965368,5
+rrf_fusion,8,50,"Usual Suspects, The (1995)",0.04994425863991081,6
+rrf_fusion,8,1610,"Hunt for Red October, The (1990)",0.04948133243907892,7
+rrf_fusion,8,2997,Being John Malkovich (1999),0.04932727595315672,8
+rrf_fusion,8,356,Forrest Gump (1994),0.048839850621126515,9
+rrf_fusion,8,1198,Raiders of the Lost Ark (1981),0.048498809392328375,10
+rrf_fusion,8,1196,Star Wars: Episode V - The Empire Strikes Back (1980),0.0475698555856803,11
+rrf_fusion,8,1358,Sling Blade (1996),0.04715311651610944,12
+rrf_fusion,8,1,Toy Story (1995),0.046407137731338644,13
+rrf_fusion,8,1784,As Good As It Gets (1997),0.043719064523927674,14
+rrf_fusion,8,34,Babe (1995),0.042919246373557984,15
+rrf_fusion,8,32,Twelve Monkeys (1995),0.04221721721721722,16
+rrf_fusion,8,590,Dances with Wolves (1990),0.042155603864664534,17
+rrf_fusion,8,47,Seven (Se7en) (1995),0.04138096926115359,18
+rrf_fusion,8,1923,There's Something About Mary (1998),0.03925412648816905,19
+rrf_fusion,8,3578,Gladiator (2000),0.03888986361690106,20
+rrf_fusion,9,296,Pulp Fiction (1994),0.060009107468123865,1
+rrf_fusion,9,2997,Being John Malkovich (1999),0.05926489183228025,2
+rrf_fusion,9,2396,Shakespeare in Love (1998),0.05908845642784643,3
+rrf_fusion,9,110,Braveheart (1995),0.05763517528223411,4
+rrf_fusion,9,1196,Star Wars: Episode V - The Empire Strikes Back (1980),0.05608085638015801,5
+rrf_fusion,9,589,Terminator 2: Judgment Day (1991),0.05607204247622242,6
+rrf_fusion,9,260,Star Wars: Episode IV - A New Hope (1977),0.05446454865099097,7
+rrf_fusion,9,1198,Raiders of the Lost Ark (1981),0.054192720859387526,8
+rrf_fusion,9,356,Forrest Gump (1994),0.05383534876935498,9
+rrf_fusion,9,1197,"Princess Bride, The (1987)",0.052408949340730655,10
+rrf_fusion,9,34,Babe (1995),0.051754075124025516,11
+rrf_fusion,9,858,"Godfather, The (1972)",0.051177364088801455,12
+rrf_fusion,9,1193,One Flew Over the Cuckoo's Nest (1975),0.0510826054029136,13
+rrf_fusion,9,3578,Gladiator (2000),0.05072769244956761,14
+rrf_fusion,9,1270,Back to the Future (1985),0.04951633441237682,15
+rrf_fusion,9,32,Twelve Monkeys (1995),0.049209257874342806,16
+rrf_fusion,9,480,Jurassic Park (1993),0.04782873855467708,17
+rrf_fusion,9,1610,"Hunt for Red October, The (1990)",0.04743915525682177,18
+rrf_fusion,9,1580,Men in Black (1997),0.04539169221538836,19
+rrf_fusion,9,1097,E.T. the Extra-Terrestrial (1982),0.045165437653436516,20
+rrf_fusion,10,1196,Star Wars: Episode V - The Empire Strikes Back (1980),0.048915917503966164,1
+rrf_fusion,10,260,Star Wars: Episode IV - A New Hope (1977),0.048651507139079855,2
+rrf_fusion,10,2571,"Matrix, The (1999)",0.04688263125763126,3
+rrf_fusion,10,1097,E.T. the Extra-Terrestrial (1982),0.04538690476190476,4
+rrf_fusion,10,318,"Shawshank Redemption, The (1994)",0.04435015112764473,5
+rrf_fusion,10,593,"Silence of the Lambs, The (1991)",0.044063886647841874,6
+rrf_fusion,10,457,"Fugitive, The (1993)",0.043135859574215736,7
+rrf_fusion,10,2028,Saving Private Ryan (1998),0.0431154176521115,8
+rrf_fusion,10,1240,"Terminator, The (1984)",0.042679278284083584,9
+rrf_fusion,10,527,Schindler's List (1993),0.04183939072592307,10
+rrf_fusion,10,1136,Monty Python and the Holy Grail (1974),0.041159941035562926,11
+rrf_fusion,10,2797,Big (1988),0.04057315233785822,12
+rrf_fusion,10,1036,Die Hard (1988),0.03997825913045933,13
+rrf_fusion,10,1610,"Hunt for Red October, The (1990)",0.039741088111038506,14
+rrf_fusion,10,608,Fargo (1996),0.03873489694385217,15
+rrf_fusion,10,1259,Stand by Me (1986),0.038153204819871486,16
+rrf_fusion,10,1200,Aliens (1986),0.03804927948763565,17
+rrf_fusion,10,2916,Total Recall (1990),0.036072351421188635,18
+rrf_fusion,10,1374,Star Trek: The Wrath of Khan (1982),0.035742035742035744,19
+rrf_fusion,10,1617,L.A. Confidential (1997),0.03439751552795031,20

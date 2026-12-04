@@ -1,0 +1,63 @@
+{
+  "stages": {
+    "setup": {
+      "duration_ms": 151.7805,
+      "peak_memory_mb": null
+    },
+    "model_fit": {
+      "duration_ms": 1183.3652,
+      "peak_memory_mb": 11.5997
+    },
+    "recall": {
+      "duration_ms": 34306.21,
+      "peak_memory_mb": null
+    },
+    "evaluation": {
+      "duration_ms": 3.3445,
+      "peak_memory_mb": null
+    }
+  },
+  "algorithms": {
+    "popular": {
+      "build_or_train_ms": null,
+      "evaluation_duration_ms": 436.9941
+    },
+    "item_cf": {
+      "build_or_train_ms": null,
+      "evaluation_duration_ms": 509.2003
+    },
+    "user_cf": {
+      "build_or_train_ms": null,
+      "evaluation_duration_ms": 515.0128
+    },
+    "als": {
+      "build_or_train_ms": 1183.365199714899,
+      "evaluation_duration_ms": 499.1909
+    },
+    "weighted_fusion": {
+      "build_or_train_ms": null,
+      "evaluation_duration_ms": 4168.5615
+    },
+    "rrf_fusion": {
+      "build_or_train_ms": null,
+      "evaluation_duration_ms": 3411.4746
+    }
+  },
+  "als_training": {
+    "train_duration_ms": 1183.1027,
+    "peak_memory_mb": 11.5997,
+    "user_factor_shape": [
+      6040,
+      64
+    ],
+    "item_factor_shape": [
+      3706,
+      64
+    ],
+    "factors_finite": true,
+    "trained_interactions": 469250,
+    "items_without_train_positive": 241,
+    "model_version": null
+  },
+  "peak_memory_mb": 11.5997
+}

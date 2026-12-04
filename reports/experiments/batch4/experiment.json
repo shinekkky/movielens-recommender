@@ -1,0 +1,315 @@
+{
+  "experiment_id": "a40ad2adf9af4bedaf02131cbfcda3b6",
+  "created_at": "2026-12-03T17:31:20",
+  "status": "success",
+  "stages": {
+    "setup": {
+      "finished_at": "2026-12-03T17:31:21",
+      "duration_ms": 151.7805
+    },
+    "model_fit": {
+      "finished_at": "2026-12-03T17:31:22",
+      "duration_ms": 1183.3652
+    },
+    "recall": {
+      "finished_at": "2026-12-03T17:31:56",
+      "duration_ms": 34306.21
+    },
+    "evaluation": {
+      "finished_at": "2026-12-03T17:31:56",
+      "duration_ms": 3.3445
+    },
+    "report": {
+      "finished_at": "2026-12-03T17:31:56",
+      "duration_ms": 90.8581
+    }
+  },
+  "algorithms": [
+    {
+      "algorithm": "popular",
+      "algorithm_version": "popular",
+      "candidate_count": 3423,
+      "evaluated_user_count": 5789,
+      "evaluation_duration_ms": 436.9941,
+      "build_or_train_ms": null,
+      "status": "success",
+      "error_type": null,
+      "error_message": null
+    },
+    {
+      "algorithm": "item_cf",
+      "algorithm_version": "sparse_cosine_item_cf",
+      "candidate_count": 450,
+      "evaluated_user_count": 5789,
+      "evaluation_duration_ms": 509.2003,
+      "build_or_train_ms": null,
+      "status": "success",
+      "error_type": null,
+      "error_message": null
+    },
+    {
+      "algorithm": "user_cf",
+      "algorithm_version": "sparse_on_demand_user_cf",
+      "candidate_count": 1054,
+      "evaluated_user_count": 5789,
+      "evaluation_duration_ms": 515.0128,
+      "build_or_train_ms": null,
+      "status": "success",
+      "error_type": null,
+      "error_message": null
+    },
+    {
+      "algorithm": "als",
+      "algorithm_version": "implicit-als-0.7.3-cpu",
+      "candidate_count": 2075,
+      "evaluated_user_count": 5789,
+      "evaluation_duration_ms": 499.1909,
+      "build_or_train_ms": 1183.365199714899,
+      "status": "success",
+      "error_type": null,
+      "error_message": null
+    },
+    {
+      "algorithm": "weighted_fusion",
+      "algorithm_version": "weighted_score_fusion",
+      "candidate_count": 166,
+      "evaluated_user_count": 5789,
+      "evaluation_duration_ms": 4168.5615,
+      "build_or_train_ms": null,
+      "status": "success",
+      "error_type": null,
+      "error_message": null
+    },
+    {
+      "algorithm": "rrf_fusion",
+      "algorithm_version": "reciprocal_rank_fusion",
+      "candidate_count": 167,
+      "evaluated_user_count": 5789,
+      "evaluation_duration_ms": 3411.4746,
+      "build_or_train_ms": null,
+      "status": "success",
+      "error_type": null,
+      "error_message": null
+    }
+  ],
+  "error_type": null,
+  "error_message": null,
+  "mode": "full",
+  "parameters": {
+    "als": {
+      "factors": 64,
+      "regularization": 0.05,
+      "iterations": 15,
+      "alpha": 40.0,
+      "random_state": 42,
+      "model_version": "implicit-als-0.7.3-cpu",
+      "num_threads": 1
+    },
+    "fusion": {
+      "sources": [
+        "popular",
+        "item_cf",
+        "user_cf",
+        "als"
+      ],
+      "weighted": {
+        "weights": {
+          "popular": 0.1,
+          "item_cf": 0.35,
+          "user_cf": 0.25,
+          "als": 0.3
+        }
+      },
+      "rrf": {
+        "c": 60.0
+      },
+      "per_source_candidates": 100
+    },
+    "evaluation": {
+      "recall_k_list": [
+        10,
+        20
+      ],
+      "min_validation_positives": 1,
+      "coverage_universe": "train_positive_items",
+      "segment_edges": [
+        10,
+        50
+      ]
+    }
+  },
+  "random_state": 42,
+  "config_snapshot": {
+    "project": {
+      "name": "user-behavior-recommendation-system",
+      "description": "MovieLens 1M 用户行为电影推荐系统",
+      "seed": 42,
+      "python_version": "3.14"
+    },
+    "paths": {
+      "raw_dir": "data/raw/ml-1m",
+      "raw_ratings": "data/raw/ml-1m/ratings.dat",
+      "raw_movies": "data/raw/ml-1m/movies.dat",
+      "raw_users": "data/raw/ml-1m/users.dat",
+      "processed_dir": "data/processed",
+      "split_dir": "data/split",
+      "recommendations_dir": "data/recommendations/batch3",
+      "batch4_dir": "data/recommendations/batch4",
+      "experiments_dir": "reports/experiments/batch4",
+      "features_dir": "data/features",
+      "models_dir": "models",
+      "figures_dir": "reports/figures",
+      "results_dir": "reports/experiment_results"
+    },
+    "data": {
+      "separator": "::",
+      "encoding": "latin-1",
+      "rating_min": 1,
+      "rating_max": 5,
+      "positive_rating_threshold": 4,
+      "min_user_interactions": 5,
+      "expected_rows": {
+        "ratings": 1000209,
+        "movies": 3883,
+        "users": 6040
+      },
+      "expected_genres": [
+        "Action",
+        "Adventure",
+        "Animation",
+        "Children's",
+        "Comedy",
+        "Crime",
+        "Documentary",
+        "Drama",
+        "Fantasy",
+        "Film-Noir",
+        "Horror",
+        "Musical",
+        "Mystery",
+        "Romance",
+        "Sci-Fi",
+        "Thriller",
+        "War",
+        "Western"
+      ],
+      "age_map": {
+        "1": "Under 18",
+        "18": "18-24",
+        "25": "25-34",
+        "35": "35-44",
+        "45": "45-49",
+        "50": "50-55",
+        "56": "56+"
+      },
+      "occupation_map": {
+        "0": "other/not specified",
+        "1": "academic/educator",
+        "2": "artist",
+        "3": "clerical/admin",
+        "4": "college/grad student",
+        "5": "customer service",
+        "6": "doctor/health care",
+        "7": "executive/managerial",
+        "8": "farmer",
+        "9": "homemaker",
+        "10": "K-12 student",
+        "11": "lawyer",
+        "12": "programmer",
+        "13": "retired",
+        "14": "sales/marketing",
+        "15": "scientist",
+        "16": "self-employed",
+        "17": "technician/engineer",
+        "18": "tradesman/craftsman",
+        "19": "unemployed",
+        "20": "writer"
+      }
+    },
+    "split": {
+      "train_ratio": 0.8,
+      "val_ratio": 0.1,
+      "test_ratio": 0.1,
+      "order_by": "timestamp",
+      "tie_breaker": "movie_id",
+      "min_user_interactions": 20,
+      "positive_rating_threshold": 4
+    },
+    "recommendation": {
+      "default_top_k": 10,
+      "max_top_k": 100,
+      "sample_users": 20,
+      "popular": {
+        "min_positive_users": 1
+      },
+      "item_cf": {
+        "top_neighbors": 50,
+        "min_cooccurrence": 2,
+        "similarity_threshold": 0.0
+      },
+      "user_cf": {
+        "top_neighbors": 50,
+        "similarity_threshold": 0.0
+      },
+      "als": {
+        "factors": 64,
+        "regularization": 0.05,
+        "iterations": 15,
+        "alpha": 40.0,
+        "random_state": 42,
+        "model_version": "implicit-als-0.7.3-cpu",
+        "num_threads": 1
+      },
+      "fusion": {
+        "sources": [
+          "popular",
+          "item_cf",
+          "user_cf",
+          "als"
+        ],
+        "weighted": {
+          "weights": {
+            "popular": 0.1,
+            "item_cf": 0.35,
+            "user_cf": 0.25,
+            "als": 0.3
+          }
+        },
+        "rrf": {
+          "c": 60.0
+        },
+        "per_source_candidates": 100
+      }
+    },
+    "evaluation": {
+      "k_list": [
+        5,
+        10,
+        20
+      ],
+      "bootstrap_iters": 1000,
+      "bootstrap_ci": 0.95,
+      "recall_k_list": [
+        10,
+        20
+      ],
+      "min_validation_positives": 1,
+      "coverage_universe": "train_positive_items",
+      "segment_edges": [
+        10,
+        50
+      ],
+      "segment_labels": [
+        "short",
+        "medium",
+        "long"
+      ]
+    },
+    "experiment": {
+      "recall_sample_users": 10
+    }
+  },
+  "dataset_version": "movielens-1m@2026-12-03T17:27:28",
+  "split_version": "user-temporal-0.8-0.1-0.1@2026-12-03T17:27:33",
+  "finished_at": "2026-12-03T17:31:56"
+}

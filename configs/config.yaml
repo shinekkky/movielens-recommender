@@ -1,0 +1,144 @@
+project:
+  name: user-behavior-recommendation-system
+  description: MovieLens 1M 用户行为电影推荐系统
+  seed: 42
+  python_version: "3.14"
+
+paths:
+  raw_dir: data/raw/ml-1m
+  raw_ratings: data/raw/ml-1m/ratings.dat
+  raw_movies: data/raw/ml-1m/movies.dat
+  raw_users: data/raw/ml-1m/users.dat
+  processed_dir: data/processed
+  split_dir: data/split
+  recommendations_dir: data/recommendations/batch3
+  batch4_dir: data/recommendations/batch4
+  experiments_dir: reports/experiments/batch4
+  features_dir: data/features
+  models_dir: models
+  figures_dir: reports/figures
+  results_dir: reports/experiment_results
+
+data:
+  separator: "::"
+  encoding: latin-1
+  rating_min: 1
+  rating_max: 5
+  # 评分 >= 4 视为正反馈；该规则在 Batch 2 用于构建正反馈矩阵
+  positive_rating_threshold: 4
+  # Batch 2 对交互数不足用户的过滤阈值（本数据集所有用户 >= 20 条，不会被过滤）
+  min_user_interactions: 5
+  expected_rows:
+    ratings: 1000209
+    movies: 3883
+    users: 6040
+  expected_genres:
+    - Action
+    - Adventure
+    - Animation
+    - Children's
+    - Comedy
+    - Crime
+    - Documentary
+    - Drama
+    - Fantasy
+    - Film-Noir
+    - Horror
+    - Musical
+    - Mystery
+    - Romance
+    - Sci-Fi
+    - Thriller
+    - War
+    - Western
+  age_map:
+    1: "Under 18"
+    18: "18-24"
+    25: "25-34"
+    35: "35-44"
+    45: "45-49"
+    50: "50-55"
+    56: "56+"
+  occupation_map:
+    0: "other/not specified"
+    1: "academic/educator"
+    2: "artist"
+    3: "clerical/admin"
+    4: "college/grad student"
+    5: "customer service"
+    6: "doctor/health care"
+    7: "executive/managerial"
+    8: "farmer"
+    9: "homemaker"
+    10: "K-12 student"
+    11: "lawyer"
+    12: "programmer"
+    13: "retired"
+    14: "sales/marketing"
+    15: "scientist"
+    16: "self-employed"
+    17: "technician/engineer"
+    18: "tradesman/craftsman"
+    19: "unemployed"
+    20: "writer"
+
+split:
+  # 按用户内部 timestamp、movie_id 排序后切分；比例必须合计为 1
+  train_ratio: 0.8
+  val_ratio: 0.1
+  test_ratio: 0.1
+  order_by: timestamp
+  tie_breaker: movie_id
+  # Batch 2 前提：每个用户至少 20 条交互；不足则明确报错，不静默丢弃
+  min_user_interactions: 20
+  positive_rating_threshold: 4
+
+recommendation:
+  default_top_k: 10
+  max_top_k: 100
+  sample_users: 20
+  popular:
+    min_positive_users: 1
+  item_cf:
+    top_neighbors: 50
+    min_cooccurrence: 2
+    similarity_threshold: 0.0
+  user_cf:
+    top_neighbors: 50
+    similarity_threshold: 0.0
+  als:
+    factors: 64
+    regularization: 0.05
+    iterations: 15
+    alpha: 40.0
+    random_state: 42
+    model_version: implicit-als-0.7.3-cpu
+    num_threads: 1
+  fusion:
+    sources: [popular, item_cf, user_cf, als]
+    weighted:
+      # 权重为相对重要性，内部会归一化；禁止用 Test 指标挑选
+      weights:
+        popular: 0.10
+        item_cf: 0.35
+        user_cf: 0.25
+        als: 0.30
+    rrf:
+      c: 60.0
+    per_source_candidates: 100
+
+evaluation:
+  k_list: [5, 10, 20]
+  bootstrap_iters: 1000
+  bootstrap_ci: 0.95
+  # Batch 4 离线召回评测（Validation Positive 作为相关集合）
+  recall_k_list: [10, 20]
+  min_validation_positives: 1
+  # 覆盖率分母：train_positive_items / train_interaction_items / rated_items
+  coverage_universe: train_positive_items
+  # 按 Train 正反馈历史长度分层：<10 短历史，[10,50) 中等，>=50 长历史
+  segment_edges: [10, 50]
+  segment_labels: [short, medium, long]
+
+experiment:
+  recall_sample_users: 10

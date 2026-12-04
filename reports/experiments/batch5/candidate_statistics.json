@@ -1,0 +1,308 @@
+{
+  "window_id": "validation",
+  "users_queried": 5789,
+  "users_with_candidates": 5789,
+  "users_without_candidates": 0,
+  "users_without_label_positive": 482,
+  "unique_candidates": 1185684,
+  "source_candidate_counts": {
+    "popular": 578900,
+    "item_cf": 578900,
+    "user_cf": 578900,
+    "als": 578900
+  },
+  "candidates_before_dedup": 2315600,
+  "deduplicated_removed": 1129916,
+  "candidate_count_summary": {
+    "mean": 204.81672136811193,
+    "median": 200.0,
+    "p90": 245.0,
+    "p95": 251.0,
+    "min": 146.0,
+    "max": 309.0
+  },
+  "source_count_distribution": {
+    "4": 5789
+  },
+  "candidate_source_count_distribution": {
+    "1": 564734,
+    "2": 259503,
+    "3": 213928,
+    "4": 147519
+  },
+  "positive_candidate_count": 27508,
+  "negative_candidate_count": 1158176,
+  "candidate_pool_recall": {
+    "mean_candidate_pool_recall": 0.5767765231242753,
+    "evaluated_users": 5789,
+    "users_without_candidates": 0
+  },
+  "training": [
+    {
+      "rows_before": 33537,
+      "rows_after": 9002,
+      "positive_rows": 2690,
+      "negative_rows": 6312,
+      "users_with_positive_candidates": 150,
+      "users_without_positive_candidates": 15,
+      "skipped_reasons": {
+        "no_positive_candidate": 15
+      },
+      "negative_ratio": 3.0
+    },
+    {
+      "rows_before": 39490,
+      "rows_after": 9155,
+      "positive_rows": 2405,
+      "negative_rows": 6750,
+      "users_with_positive_candidates": 168,
+      "users_without_positive_candidates": 24,
+      "skipped_reasons": {
+        "no_positive_candidate": 24
+      },
+      "negative_ratio": 3.0
+    },
+    {
+      "rows_before": 44073,
+      "rows_after": 7871,
+      "positive_rows": 2036,
+      "negative_rows": 5835,
+      "users_with_positive_candidates": 184,
+      "users_without_positive_candidates": 19,
+      "skipped_reasons": {
+        "no_positive_candidate": 19
+      },
+      "negative_ratio": 3.0
+    },
+    {
+      "rows_before": 33053,
+      "rows_after": 6254,
+      "positive_rows": 1607,
+      "negative_rows": 4647,
+      "users_with_positive_candidates": 141,
+      "users_without_positive_candidates": 14,
+      "skipped_reasons": {
+        "no_positive_candidate": 14
+      },
+      "negative_ratio": 3.0
+    },
+    {
+      "rows_before": 20144,
+      "rows_after": 2901,
+      "positive_rows": 727,
+      "negative_rows": 2174,
+      "users_with_positive_candidates": 83,
+      "users_without_positive_candidates": 8,
+      "skipped_reasons": {
+        "no_positive_candidate": 8
+      },
+      "negative_ratio": 3.0
+    },
+    {
+      "rows_before": 13051,
+      "rows_after": 2656,
+      "positive_rows": 666,
+      "negative_rows": 1990,
+      "users_with_positive_candidates": 59,
+      "users_without_positive_candidates": 1,
+      "skipped_reasons": {
+        "no_positive_candidate": 1
+      },
+      "negative_ratio": 3.0
+    },
+    {
+      "rows_before": 10838,
+      "rows_after": 1664,
+      "positive_rows": 416,
+      "negative_rows": 1248,
+      "users_with_positive_candidates": 48,
+      "users_without_positive_candidates": 3,
+      "skipped_reasons": {
+        "no_positive_candidate": 3
+      },
+      "negative_ratio": 3.0
+    },
+    {
+      "rows_before": 4817,
+      "rows_after": 1064,
+      "positive_rows": 266,
+      "negative_rows": 798,
+      "users_with_positive_candidates": 22,
+      "users_without_positive_candidates": 1,
+      "skipped_reasons": {
+        "no_positive_candidate": 1
+      },
+      "negative_ratio": 3.0
+    }
+  ],
+  "windows": [
+    {
+      "window_id": "global_q0.10",
+      "quantile": 0.1,
+      "cutoff_timestamp": 965644159,
+      "window_end_timestamp": 973420159,
+      "history_rows": 248248,
+      "label_rows": 177773,
+      "history_users": 2063,
+      "label_users": 1484,
+      "trainable_users": 165,
+      "excluded_users": 1898,
+      "excluded_reason_counts": {
+        "insufficient_label_positives": 1866,
+        "insufficient_history": 32
+      },
+      "label_positive_records": 105368,
+      "history_positive_records": 147748,
+      "history_timestamp_max": 965633305,
+      "label_timestamp_min": 965644259,
+      "label_timestamp_max": 973414921
+    },
+    {
+      "window_id": "global_q0.20",
+      "quantile": 0.2,
+      "cutoff_timestamp": 974584385,
+      "window_end_timestamp": 982360385,
+      "history_rows": 465084,
+      "label_rows": 300587,
+      "history_users": 3777,
+      "label_users": 2481,
+      "trainable_users": 192,
+      "excluded_users": 3585,
+      "excluded_reason_counts": {
+        "insufficient_label_positives": 3546,
+        "insufficient_history": 39
+      },
+      "label_positive_records": 174214,
+      "history_positive_records": 276947,
+      "history_timestamp_max": 974584376,
+      "label_timestamp_min": 974584401,
+      "label_timestamp_max": 982360083
+    },
+    {
+      "window_id": "global_q0.30",
+      "quantile": 0.3,
+      "cutoff_timestamp": 983524612,
+      "window_end_timestamp": 991300612,
+      "history_rows": 767853,
+      "label_rows": 8471,
+      "history_users": 6035,
+      "label_users": 219,
+      "trainable_users": 203,
+      "excluded_users": 5832,
+      "excluded_reason_counts": {
+        "insufficient_label_positives": 5797,
+        "insufficient_history": 35
+      },
+      "label_positive_records": 4893,
+      "history_positive_records": 452536,
+      "history_timestamp_max": 983511134,
+      "label_timestamp_min": 983563724,
+      "label_timestamp_max": 991288043
+    },
+    {
+      "window_id": "global_q0.40",
+      "quantile": 0.4,
+      "cutoff_timestamp": 992464838,
+      "window_end_timestamp": 1000240838,
+      "history_rows": 777542,
+      "label_rows": 6709,
+      "history_users": 6036,
+      "label_users": 169,
+      "trainable_users": 155,
+      "excluded_users": 5881,
+      "excluded_reason_counts": {
+        "insufficient_label_positives": 5852,
+        "insufficient_history": 29
+      },
+      "label_positive_records": 3770,
+      "history_positive_records": 458046,
+      "history_timestamp_max": 992446438,
+      "label_timestamp_min": 992474332,
+      "label_timestamp_max": 1000233943
+    },
+    {
+      "window_id": "global_q0.50",
+      "quantile": 0.5,
+      "cutoff_timestamp": 1001405065,
+      "window_end_timestamp": 1009181065,
+      "history_rows": 784979,
+      "label_rows": 3292,
+      "history_users": 6037,
+      "label_users": 108,
+      "trainable_users": 91,
+      "excluded_users": 5946,
+      "excluded_reason_counts": {
+        "insufficient_label_positives": 5921,
+        "insufficient_history": 25
+      },
+      "label_positive_records": 1822,
+      "history_positive_records": 462247,
+      "history_timestamp_max": 1001382532,
+      "label_timestamp_min": 1001445854,
+      "label_timestamp_max": 1009174904
+    },
+    {
+      "window_id": "global_q0.60",
+      "quantile": 0.6,
+      "cutoff_timestamp": 1010345292,
+      "window_end_timestamp": 1018121292,
+      "history_rows": 788943,
+      "label_rows": 3393,
+      "history_users": 6038,
+      "label_users": 69,
+      "trainable_users": 60,
+      "excluded_users": 5978,
+      "excluded_reason_counts": {
+        "insufficient_label_positives": 5963,
+        "insufficient_history": 15
+      },
+      "label_positive_records": 1794,
+      "history_positive_records": 464442,
+      "history_timestamp_max": 1010317799,
+      "label_timestamp_min": 1010346780,
+      "label_timestamp_max": 1018120164
+    },
+    {
+      "window_id": "global_q0.70",
+      "quantile": 0.7,
+      "cutoff_timestamp": 1019285518,
+      "window_end_timestamp": 1027061518,
+      "history_rows": 792641,
+      "label_rows": 1748,
+      "history_users": 6039,
+      "label_users": 58,
+      "trainable_users": 51,
+      "excluded_users": 5988,
+      "excluded_reason_counts": {
+        "insufficient_label_positives": 5982,
+        "insufficient_history": 6
+      },
+      "label_positive_records": 1017,
+      "history_positive_records": 466408,
+      "history_timestamp_max": 1019279947,
+      "label_timestamp_min": 1019354690,
+      "label_timestamp_max": 1026955725
+    },
+    {
+      "window_id": "global_q0.80",
+      "quantile": 0.8,
+      "cutoff_timestamp": 1028225745,
+      "window_end_timestamp": 1036001745,
+      "history_rows": 794497,
+      "label_rows": 1281,
+      "history_users": 6039,
+      "label_users": 27,
+      "trainable_users": 23,
+      "excluded_users": 6016,
+      "excluded_reason_counts": {
+        "insufficient_label_positives": 6011,
+        "insufficient_history": 5
+      },
+      "label_positive_records": 588,
+      "history_positive_records": 467483,
+      "history_timestamp_max": 1028173161,
+      "label_timestamp_min": 1028412806,
+      "label_timestamp_max": 1035999007
+    }
+  ]
+}

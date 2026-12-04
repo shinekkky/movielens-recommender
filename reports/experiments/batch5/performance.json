@@ -1,0 +1,68 @@
+{
+  "stages": {
+    "load": {
+      "duration_ms": 186.3896
+    },
+    "windows": {
+      "duration_ms": 1243.1027
+    },
+    "training_data": {
+      "duration_ms": 94661.9046,
+      "peak_memory_mb": 241.1376
+    },
+    "validation_candidates": {
+      "duration_ms": 52698.4433
+    },
+    "ranker_inference": {
+      "duration_ms": 26700.0894
+    },
+    "evaluation": {
+      "duration_ms": 4237.8887
+    }
+  },
+  "rankers": {
+    "lr": {
+      "training_duration_ms": 363.6565,
+      "training_peak_memory_mb": 32.5697
+    },
+    "lightgbm": {
+      "training_duration_ms": 1213.2763,
+      "training_peak_memory_mb": 11.2323
+    }
+  },
+  "candidate_stats": {
+    "window_id": "validation",
+    "users_queried": 5789,
+    "users_with_candidates": 5789,
+    "users_without_candidates": 0,
+    "users_without_label_positive": 482,
+    "unique_candidates": 1185684,
+    "source_candidate_counts": {
+      "popular": 578900,
+      "item_cf": 578900,
+      "user_cf": 578900,
+      "als": 578900
+    },
+    "candidates_before_dedup": 2315600,
+    "deduplicated_removed": 1129916,
+    "candidate_count_summary": {
+      "mean": 204.81672136811193,
+      "median": 200.0,
+      "p90": 245.0,
+      "p95": 251.0,
+      "min": 146.0,
+      "max": 309.0
+    },
+    "source_count_distribution": {
+      "4": 5789
+    },
+    "candidate_source_count_distribution": {
+      "1": 564734,
+      "2": 259503,
+      "3": 213928,
+      "4": 147519
+    },
+    "positive_candidate_count": 27508,
+    "negative_candidate_count": 1158176
+  }
+}

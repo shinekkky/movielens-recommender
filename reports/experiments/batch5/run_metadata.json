@@ -1,0 +1,78 @@
+{
+  "experiment_id": "915aec5ec14d4ede8e9bffd75f864e4f",
+  "environment": {
+    "python": "3.14.7",
+    "python_executable": "C:\\Python314\\python.exe",
+    "platform": "Windows-11-10.0.22621-SP0",
+    "packages": {
+      "pandas": "3.1.0",
+      "numpy": "2.5.3",
+      "scipy": "1.18.1",
+      "scikit-learn": "1.9.1",
+      "implicit": "0.7.3",
+      "lightgbm": "4.7.0",
+      "SQLAlchemy": "2.1.9",
+      "streamlit": "1.67.0",
+      "matplotlib": "3.11.2",
+      "seaborn": "0.13.2",
+      "PyYAML": "6.0.3",
+      "pyarrow": "26.0.1",
+      "pytest": "9.1.1",
+      "joblib": "1.6.0",
+      "tqdm": "4.70.1"
+    }
+  },
+  "feature_version": "batch5-v1",
+  "ranker_metadata": {
+    "lr": {
+      "name": "lr",
+      "model_version": "lr-v1",
+      "feature_version": "batch5-v1",
+      "random_seed": 42,
+      "hyperparameters": {
+        "C": 1.0,
+        "class_weight": "balanced",
+        "max_iter": 2000,
+        "solver": "lbfgs"
+      },
+      "training_duration_ms": 363.3952,
+      "training_sample_count": 40567,
+      "positive_sample_count": 10813,
+      "negative_sample_count": 29754,
+      "model_size_bytes": 4705,
+      "model_path": "artifacts\\ranking\\models\\lr\\model.bin",
+      "metadata_path": "artifacts\\ranking\\models\\lr\\metadata.json"
+    },
+    "lightgbm": {
+      "name": "lightgbm",
+      "model_version": "lightgbm-v1",
+      "feature_version": "batch5-v1",
+      "random_seed": 42,
+      "hyperparameters": {
+        "n_estimators": 200,
+        "learning_rate": 0.05,
+        "num_leaves": 31,
+        "max_depth": -1,
+        "min_child_samples": 20,
+        "subsample": 0.9,
+        "colsample_bytree": 0.9,
+        "reg_alpha": 0.0,
+        "reg_lambda": 1.0
+      },
+      "training_duration_ms": 1213.1012,
+      "training_sample_count": 40567,
+      "positive_sample_count": 10813,
+      "negative_sample_count": 29754,
+      "model_size_bytes": 693092,
+      "model_path": "artifacts\\ranking\\models\\lightgbm\\model.bin",
+      "metadata_path": "artifacts\\ranking\\models\\lightgbm\\metadata.json"
+    }
+  },
+  "ranker_errors": {},
+  "paths": {
+    "metrics": "reports\\experiments\\batch5\\metrics.csv",
+    "segments": "reports\\experiments\\batch5\\user_segment_metrics.csv",
+    "candidate_stats": "reports\\experiments\\batch5\\candidate_statistics.json",
+    "report": "docs\\reports\\batch5.md"
+  }
+}

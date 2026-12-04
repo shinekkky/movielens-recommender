@@ -1,0 +1,204 @@
+{
+  "batch": "batch2_split",
+  "generated_at": "2026-12-03T17:27:31",
+  "overall_status": "pass",
+  "critical_failures": [],
+  "warnings": [
+    "same_timestamp_boundary_ties"
+  ],
+  "boundary_ties": {
+    "train_validation": {
+      "tie_users": 3045,
+      "train_records_at_timestamp": 6106,
+      "validation_records_at_timestamp": 5836
+    },
+    "validation_test": {
+      "tie_users": 2860,
+      "validation_records_at_timestamp": 5617,
+      "test_records_at_timestamp": 5643
+    },
+    "deterministic_tie_breaker": "movie_id",
+    "interpretation": "Equal timestamps do not imply strict user preference order. Tie-crossing boundaries are counted, not treated as leakage."
+  },
+  "checks": [
+    {
+      "name": "no_duplicate_or_cross_split_interactions",
+      "status": "pass",
+      "severity": "error",
+      "expected": {
+        "duplicate_full_rows": 0,
+        "duplicate_user_movie_pairs": 0,
+        "cross_split_pair_overlaps": 0
+      },
+      "actual": {
+        "duplicate_full_rows": 0,
+        "duplicate_user_movie_pairs": 0,
+        "cross_split_pair_overlaps": {
+          "train_validation": 0,
+          "train_test": 0,
+          "validation_test": 0
+        }
+      },
+      "details": ""
+    },
+    {
+      "name": "exact_reconstruction_of_original_ratings",
+      "status": "pass",
+      "severity": "error",
+      "expected": 1000209,
+      "actual": 1000209,
+      "details": "Concatenated split rows equal the original rating table"
+    },
+    {
+      "name": "train_timestamp_not_after_validation_per_user",
+      "status": "pass",
+      "severity": "error",
+      "expected": 0,
+      "actual": 0,
+      "details": "max(train.timestamp) <= min(validation.timestamp) for every user"
+    },
+    {
+      "name": "validation_timestamp_not_after_test_per_user",
+      "status": "pass",
+      "severity": "error",
+      "expected": 0,
+      "actual": 0,
+      "details": "max(validation.timestamp) <= min(test.timestamp) for every user"
+    },
+    {
+      "name": "train_matrix_contains_only_train_interactions",
+      "status": "pass",
+      "severity": "error",
+      "expected": {
+        "holdout_cells_nonzero": 0,
+        "train_cells_missing": 0,
+        "matrix_nnz": 797758
+      },
+      "actual": {
+        "holdout_cells_nonzero": 0,
+        "unmapped_holdout_ids": 0,
+        "train_cells_missing": 0,
+        "unmapped_train_ids": 0,
+        "matrix_nnz": 797758
+      },
+      "details": ""
+    },
+    {
+      "name": "positive_matrix_is_train_positive_only",
+      "status": "pass",
+      "severity": "error",
+      "expected": {
+        "positive_threshold": 4,
+        "train_positive_rows": 469250,
+        "positive_matrix_nnz": 469250,
+        "holdout_positive_cells_nonzero": 0
+      },
+      "actual": {
+        "train_positive_rows": 469250,
+        "validation_positive_rows": 53006,
+        "test_positive_rows": 53025,
+        "positive_matrix_nnz": 469250,
+        "holdout_positive_cells_nonzero": 0,
+        "nonpositive_train_cells_nonzero": 0
+      },
+      "details": ""
+    },
+    {
+      "name": "id_mappings_roundtrip_and_matrix_shape",
+      "status": "pass",
+      "severity": "error",
+      "expected": {
+        "matrix_shape": [
+          6040,
+          3706
+        ],
+        "user_roundtrip_errors": 0,
+        "movie_roundtrip_errors": 0
+      },
+      "actual": {
+        "matrix_shape": [
+          6040,
+          3706
+        ],
+        "user_roundtrip_errors": 0,
+        "movie_roundtrip_errors": 0,
+        "all_original_users_mapped": true,
+        "all_original_movies_mapped": true
+      },
+      "details": ""
+    },
+    {
+      "name": "matrices_match_train_parquet",
+      "status": "pass",
+      "severity": "error",
+      "expected": {
+        "interaction_nnz": 797758,
+        "positive_nnz": 469250
+      },
+      "actual": {
+        "interaction_nnz": 797758,
+        "positive_nnz": 469250
+      },
+      "details": "CSR indptr/indices/data reconstructed independently from Train"
+    },
+    {
+      "name": "matrix_coordinates_align_with_original_ids",
+      "status": "pass",
+      "severity": "error",
+      "expected": {
+        "interaction_coordinate_count": 797758,
+        "positive_coordinate_count": 469250
+      },
+      "actual": {
+        "interaction_coordinate_count": 797758,
+        "positive_coordinate_count": 469250
+      },
+      "details": ""
+    },
+    {
+      "name": "every_user_in_all_three_splits",
+      "status": "pass",
+      "severity": "error",
+      "expected": 6040,
+      "actual": {
+        "train": 6040,
+        "validation": 6040,
+        "test": 6040
+      },
+      "details": ""
+    },
+    {
+      "name": "deterministic_timestamp_ordering",
+      "status": "pass",
+      "severity": "error",
+      "expected": {
+        "ordering_violations": 0,
+        "sort": [
+          "user_id",
+          "timestamp",
+          "movie_id"
+        ]
+      },
+      "actual": {
+        "ordering_violations": {
+          "train": 0,
+          "validation": 0,
+          "test": 0
+        }
+      },
+      "details": "Each split must be sorted by user_id, timestamp, movie_id with movie_id as the deterministic tie-breaker."
+    },
+    {
+      "name": "same_timestamp_boundary_ties",
+      "status": "warn",
+      "severity": "warning",
+      "expected": "reported, not interpreted as strict precedence",
+      "actual": {
+        "train_validation_tie_users": 3045,
+        "validation_test_tie_users": 2860,
+        "tie_breaker": "movie_id"
+      },
+      "details": "Equal timestamps crossing split boundaries are counted and reported; they are not treated as leakage or strict user-preference order."
+    }
+  ]
+}

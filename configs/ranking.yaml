@@ -1,0 +1,52 @@
+# Batch 5 ranking configuration. Loaded independently from configs/config.yaml
+# so recall/evaluation configuration remains reusable and unchanged.
+
+ranking:
+  random_seed: 42
+  feature_version: batch5-v1
+  top_k: 10
+  evaluation_k: [10, 20]
+  per_source_candidates: 100
+
+windows:
+  # Global Train-only cutoffs, as fractions of the global Train time range.
+  # Each cutoff builds an independent snapshot; no cross-user future data is used.
+  # Multiple rolling cutoffs cover users who start/end at different times.
+  quantiles: [0.10, 0.20, 0.30, 0.40, 0.50, 0.60, 0.70, 0.80]
+  label_window_days: 90
+  minimum_history_interactions: 10
+  minimum_label_positives: 1
+
+training:
+  negative_sampling_ratio: 3.0
+
+features:
+  recent_window_days: 30
+  user_activity_edges: [10, 50]
+  item_smoothing: 1.0
+
+lr:
+  C: 1.0
+  class_weight: balanced
+  max_iter: 2000
+  solver: lbfgs
+  model_version: lr-v1
+
+lightgbm:
+  n_estimators: 200
+  learning_rate: 0.05
+  num_leaves: 31
+  max_depth: -1
+  min_child_samples: 20
+  subsample: 0.9
+  colsample_bytree: 0.9
+  reg_alpha: 0.0
+  reg_lambda: 1.0
+  model_version: lightgbm-v1
+
+paths:
+  models_dir: artifacts/ranking/models
+  datasets_dir: artifacts/ranking/datasets
+  features_dir: artifacts/ranking/features
+  experiments_dir: reports/experiments/batch5
+  report: docs/reports/batch5.md
