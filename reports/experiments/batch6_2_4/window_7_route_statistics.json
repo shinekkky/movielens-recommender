@@ -1,0 +1,144 @@
+{
+  "window": {
+    "window_id": "global_q0.70",
+    "quantile": 0.7,
+    "cutoff_timestamp": 1019285518,
+    "window_end_timestamp": 1027061518,
+    "history_rows": 792641,
+    "label_rows": 1748,
+    "history_users": 6039,
+    "label_users": 58,
+    "trainable_users": 51,
+    "excluded_users": 5988,
+    "excluded_reason_counts": {
+      "insufficient_label_positives": 5982,
+      "insufficient_history": 6
+    },
+    "label_positive_records": 1017,
+    "history_positive_records": 466408,
+    "history_timestamp_max": 1019279947,
+    "label_timestamp_min": 1019354690,
+    "label_timestamp_max": 1026955725
+  },
+  "route_summary": {
+    "kind": "offline_simulation",
+    "requests_total": 5789,
+    "users_total": 5789,
+    "per_state": {
+      "cold_start": {
+        "users": 1,
+        "requests": 1,
+        "personalized_used": 0,
+        "fallback_triggered": 1,
+        "empty_results": 0,
+        "items_returned": 20,
+        "personalized_usage_rate": 0.0,
+        "fallback_rate": 1.0,
+        "empty_result_rate": 0.0
+      },
+      "low_activity": {
+        "users": 468,
+        "requests": 468,
+        "personalized_used": 467,
+        "fallback_triggered": 1,
+        "empty_results": 0,
+        "items_returned": 9360,
+        "personalized_usage_rate": 0.9979,
+        "fallback_rate": 0.0021,
+        "empty_result_rate": 0.0
+      },
+      "normal_activity": {
+        "users": 5320,
+        "requests": 5320,
+        "personalized_used": 5320,
+        "fallback_triggered": 0,
+        "empty_results": 0,
+        "items_returned": 106400,
+        "personalized_usage_rate": 1.0,
+        "fallback_rate": 0.0,
+        "empty_result_rate": 0.0
+      }
+    },
+    "routes": {
+      "direct_fallback": 2,
+      "personalized": 5320,
+      "personalized_with_fallback": 467
+    },
+    "fallback_reasons": {
+      "cold_start_user": 1,
+      "no_positive_history": 1
+    },
+    "fallback_reasons_by_state": {
+      "cold_start": {
+        "cold_start_user": 1
+      },
+      "low_activity": {
+        "no_positive_history": 1
+      }
+    },
+    "popular": {
+      "distinct_movie_ids": 296,
+      "catalog_size": 3462,
+      "coverage": 0.0855
+    },
+    "result_size_distribution": {
+      "20": 5789
+    }
+  },
+  "accounting": {
+    "popular_baseline": {
+      "requests": 5789,
+      "users": 5789,
+      "empty_results": 0,
+      "empty_result_rate": 0.0,
+      "items_returned": 115780,
+      "mean_list_length": 20.0,
+      "distinct_items_at_k": {
+        "10": 124,
+        "20": 183
+      },
+      "coverage_at_k": {
+        "10": 0.03581744656268053,
+        "20": 0.05285961871750433
+      },
+      "universe_size": 3462,
+      "universe": "window_train_positive_items"
+    },
+    "personalized_fusion": {
+      "requests": 5789,
+      "users": 5789,
+      "empty_results": 1,
+      "empty_result_rate": 0.00017274140611504577,
+      "items_returned": 115760,
+      "mean_list_length": 19.9965451718777,
+      "distinct_items_at_k": {
+        "10": 319,
+        "20": 605
+      },
+      "coverage_at_k": {
+        "10": 0.09214326978625072,
+        "20": 0.17475447718082032
+      },
+      "universe_size": 3462,
+      "universe": "window_train_positive_items"
+    },
+    "router": {
+      "requests": 5789,
+      "users": 5789,
+      "empty_results": 0,
+      "empty_result_rate": 0.0,
+      "items_returned": 115780,
+      "mean_list_length": 20.0,
+      "distinct_items_at_k": {
+        "10": 319,
+        "20": 605
+      },
+      "coverage_at_k": {
+        "10": 0.09214326978625072,
+        "20": 0.17475447718082032
+      },
+      "universe_size": 3462,
+      "universe": "window_train_positive_items"
+    }
+  }
+}

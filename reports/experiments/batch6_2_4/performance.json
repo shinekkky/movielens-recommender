@@ -1,0 +1,13 @@
+{
+  "stages": {
+    "load": {
+      "duration_ms": 168.76
+    },
+    "windows": {
+      "duration_ms": 1218.5594
+    },
+    "validation_labels": {
+      "duration_ms": 55.316
+    }
+  }
+}

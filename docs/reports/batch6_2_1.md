@@ -114,9 +114,7 @@ class UserStateClassifier:
 
     def classify_record(self, record: UserStateRecord) -> UserState: ...
 
-    def classify_many(
-        self, records: Sequence[UserStateRecord]
-    ) -> list[UserState]: ...
+    def classify_many(self, records: Sequence[UserStateRecord]) -> list[UserState]: ...
 ```
 
 分类规则（阈值全部来自 `self.config`，不硬编码）：

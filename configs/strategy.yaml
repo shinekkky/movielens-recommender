@@ -12,3 +12,30 @@ user_state:
   # activity. Users with history but zero positives cannot use collaborative
   # filtering, so they must remain low-activity.
   min_positive_history: 1
+
+# Batch 6.2.2 Train-only popular fallback. Popularity is computed solely from
+# the Train positive matrix; Validation/Test interactions never influence it.
+fallback:
+  # When false the strategy records a skipped decision and emits no popular
+  # items instead of degrading silently.
+  enabled: true
+  # Only the global popular fallback is implemented; the value is validated
+  # so an unsupported strategy fails loudly.
+  strategy: popular
+  # Configured output cap. The effective cap for one request is
+  # min(top_k, RecommendationContext.request_top_k).
+  top_k: 20
+  # Exclude movies present in the user's Train interaction history.
+  exclude_seen: true
+
+# Batch 6.2.3 recommendation router. The router only orchestrates user-state
+# classification, personalized recall, and the popular fallback; it performs
+# no recall, popularity, or filtering computation of its own.
+router:
+  # Requests with RecommendationContext.request_top_k above this bound are
+  # rejected with RouterError. The default aligns with the recall layer's
+  # recommendation.max_top_k so oversized requests fail early and clearly.
+  # Set to null to disable the check.
+  max_request_top_k: 100
+
+

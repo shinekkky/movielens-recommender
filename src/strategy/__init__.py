@@ -3,11 +3,28 @@
 from src.strategy.base import BaseRecommendationStrategy
 from src.strategy.config import StrategyConfig, StrategyConfigError
 from src.strategy.context import ContextValidationError, RecommendationContext
+from src.strategy.fallback import (
+    POPULAR_MODEL_VERSION,
+    FallbackConfig,
+    FallbackConfigError,
+    FallbackError,
+    FallbackReason,
+    PopularFallbackStrategy,
+    RecoverableRecallError,
+)
 from src.strategy.result import (
     RecallContribution,
     RecommendationItem,
     RecommendationResult,
     ResultValidationError,
+)
+from src.strategy.router import (
+    RecommendationRouter,
+    Route,
+    RouterConfig,
+    RouterConfigError,
+    RouterError,
+    RouteStatisticsRecorder,
 )
 from src.strategy.sources import (
     ALL_RECALL_SOURCES,
@@ -32,15 +49,28 @@ from src.strategy.user_state import (
 
 __all__ = [
     "ALL_RECALL_SOURCES",
+    "POPULAR_MODEL_VERSION",
     "BaseRecommendationStrategy",
     "ContextValidationError",
+    "FallbackConfig",
+    "FallbackConfigError",
+    "FallbackError",
+    "FallbackReason",
+    "PopularFallbackStrategy",
     "RecallContribution",
     "RecallSource",
     "RecallSourceError",
     "RecommendationContext",
     "RecommendationItem",
     "RecommendationResult",
+    "RecommendationRouter",
+    "RecoverableRecallError",
     "ResultValidationError",
+    "Route",
+    "RouteStatisticsRecorder",
+    "RouterConfig",
+    "RouterConfigError",
+    "RouterError",
     "StageTrace",
     "StrategyConfig",
     "StrategyConfigError",
